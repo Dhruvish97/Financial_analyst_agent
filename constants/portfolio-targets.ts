@@ -98,12 +98,11 @@ export const AGGRESSIVE_TARGET: PortfolioTarget = {
   label: "Aggressive",
   tagline: "Maximum Growth · High Conviction",
   description:
-    "Concentrates in high-7-Powers moat companies and secular megatrends, accepting short-term volatility for 5–10 year returns. " +
-    "November 25, 2026 rebuild: after the AI-led correction, suggestions were re-screened from scratch on moat, price reset, " +
-    "balance-sheet resilience and event risk. AI chips are still suggested but tilted to the companies that get paid and have " +
-    "pricing power (TSM, NVDA, AVGO) rather than memory or debt-funded AI infrastructure — three of the four biggest AI spenders " +
-    "are now free-cash-flow negative and AI credit spreads are at records. High-multiple software (PLTR, NET, CRWD) and names with " +
-    "no pullback were dropped; pulled-back quality outside AI (JPM, UNH, NFLX, ETN) was added. A December Fed hike is ~95% priced.",
+    "Concentrates in high-7-Powers moat companies and secular megatrends, accepting short-term volatility for 5–10 " +
+    "year returns. December 14, 2026: the Fed raised rates to 4.00–4.25% on Dec 9 and signalled a higher 2027 path, " +
+    "and AI financing is tighter. AI chips are still suggested but tilted to suppliers with pricing power (TSM, AVGO) " +
+    "with NVDA sized down while its investigations are open. Pulled-back quality outside AI (JPM, UNH, NFLX, CPRT) is " +
+    "the diversifier.",
   riskLevel: "Aggressive",
   timeHorizon: "5–10+ years",
   icon: "🚀",
@@ -119,22 +118,22 @@ export const AGGRESSIVE_TARGET: PortfolioTarget = {
     {
       sector: "Cybersecurity / Cloud",
       targetPct: 15,
-      description: "Switching-cost moats in enterprise software and security — favor the cheaper names (CRM ~12x forward) over premium multiples (CRWD ~127x, NET ~150x) while the Fed is hiking; ORCL dropped on credit risk",
+      description: "Switching-cost moats in enterprise software and security — favor the cheaper names (CRM ~12x forward) over premium multiples (CRWD ~150x) while the Fed is hiking; ORCL dropped on credit risk",
       suggestedBuys: ["CRM", "PANW", "ANET", "CRWD"],
       color: "#3b82f6",
     },
     {
       sector: "Semiconductors",
       targetPct: 12,
-      description: "Own the chip companies that get paid and have pricing power (TSM, NVDA, AVGO); memory (MU) and small high-multiple AI names (ALAB, CRDO) left out as the most cyclical links if AI buyers slow spending",
-      suggestedBuys: ["TSM", "NVDA", "AVGO", "ASML", "AMD"],
+      description: "Own the chip companies that get paid and have pricing power (TSM, NVDA, AVGO); memory (MU) and small high-multiple AI names left out as the most cyclical links if AI buyers slow spending",
+      suggestedBuys: ["TSM", "AVGO", "ASML", "NVDA", "AMD"],
       color: "#f59e0b",
     },
     {
       sector: "Consumer Growth",
       targetPct: 10,
       description: "Brand moat + pricing power; NFLX at its cheapest multiple in years is the pick outside the AI-capex trade, MELI dropped on margin and FX pressure",
-      suggestedBuys: ["NFLX", "AMZN", "MCD"],
+      suggestedBuys: ["NFLX", "AMZN", "MCD", "CPRT"],
       color: "#ec4899",
     },
     {

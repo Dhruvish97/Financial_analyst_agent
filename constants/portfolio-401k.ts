@@ -1,6 +1,10 @@
 /**
  * 401k Portfolio — Long Term, Moderately Conservative
  *
+ * DECEMBER 14, 2026 — WEEKLY REFRESH (no allocation changes)
+ *   Fed hiked to 4.00–4.25% on Dec 9 and signalled a higher 2027 path; November CPI 3.7%.
+ *   This supports the Nov 25 tilt toward short Treasuries and TIPS.
+ *
  * ═══════════════════════════════════════════════════════════════════════════════════════
  * NOVEMBER 25, 2026 — FROM-SCRATCH REBUILD (human-requested)
  * ═══════════════════════════════════════════════════════════════════════════════════════
@@ -44,11 +48,10 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
   accentColor: "border-blue-500/40",
   cardGradient: "from-blue-500/10 to-transparent",
   description:
-    "Rebuilt Nov 25, 2026 for a rate-hiking, above-target-inflation regime. Broad US and international index funds " +
-    "remain the growth engine (44%), with international raised because it trades at a wider discount to the US than usual. " +
-    "Fixed income stays ~28% but is now split across core bonds, short Treasuries and inflation-protected TIPS, so the " +
-    "portfolio is less exposed to further rate hikes. Gold and REITs were trimmed after a hiking cycle showed how " +
-    "rate-sensitive both are.",
+    "Rebuilt on Nov 25, 2026 for a rate-hiking, above-target-inflation regime and refreshed Dec 14, after the Fed " +
+    "raised rates to 4.00–4.25% and signalled more in 2027. Broad US and international index funds remain the growth " +
+    "engine (44%). Fixed income stays ~28%, split across core bonds, short Treasuries and inflation-protected TIPS. " +
+    "Gold and REITs are held at smaller weights.",
   promptsUsed: [
     "Prompt #5  — BlackRock Portfolio Builder (asset allocation + Sharpe optimisation)",
     "Prompt #3  — Bridgewater Risk Assessment (rate regime, inflation & tail-risk hedging)",
@@ -64,8 +67,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "US Broad Market",
       allocation: 30,
       rationale:
-        "One-ticket exposure to ~4,000 US stocks at a 0.03% fee. Raised from 28% because the whole US market is ~8% off its " +
-        "high — buying broadly on the dip, rather than just the AI names that fell hardest, is the right move for a 20–30 year account.",
+        "One-ticket exposure to ~4,000 US stocks at a 0.03% fee. The US market is ~10% off its high; buying the whole " +
+        "market, rather than only the names that fell hardest, suits a 20–30 year account.",
       color: "#3b82f6",
       risk: "Low",
     },
@@ -76,8 +79,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "International Equity",
       allocation: 14,
       rationale:
-        "8,000+ non-US stocks at roughly 14x earnings versus ~22x for the S&P 500. Raised from 12% because that valuation gap is " +
-        "wider than usual after the US tech correction. A strong dollar is the near-term headwind; over decades it tends to mean-revert.",
+        "8,000+ non-US stocks at a wide valuation discount to the US. A strong dollar and new US tariff proposals are " +
+        "near-term headwinds; over decades the diversification is the point.",
       color: "#60a5fa",
       risk: "Medium",
     },
@@ -88,8 +91,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "Fixed Income",
       allocation: 14,
       rationale:
-        "Core investment-grade bonds and the portfolio's main shock absorber in an equity drawdown. Trimmed from 22% because its " +
-        "intermediate duration loses value if the Fed keeps hiking; the difference moved into short Treasuries and TIPS below.",
+        "Core investment-grade bonds and the main shock absorber in an equity drawdown. Kept at 14% because intermediate " +
+        "duration still loses value if the Fed hikes further in 2027, as its new projections suggest.",
       color: "#93c5fd",
       risk: "Low",
     },
@@ -112,8 +115,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "Inflation-Protected Bonds",
       allocation: 8,
       rationale:
-        "New. Treasury Inflation-Protected Securities adjust principal with CPI, so they hedge inflation directly — useful with " +
-        "headline PCE at 3.8%. Replaces part of the gold allocation, which hedges inflation only loosely and just fell ~36% as real yields rose.",
+        "Treasury Inflation-Protected Securities adjust principal with CPI, so they hedge inflation directly. Useful with " +
+        "November CPI at 3.7% and the Fed describing inflation as too high.",
       color: "#0ea5e9",
       risk: "Low",
     },
@@ -136,8 +139,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "Short-Term Fixed Income",
       allocation: 6,
       rationale:
-        "New to this portfolio. 1–3 year Treasuries yield roughly in line with the 3.75–4.00% policy rate with very little price risk if " +
-        "rates keep rising. Dry powder to rebalance into stocks if the correction deepens.",
+        "1–3 year Treasuries yield roughly in line with the 4.00–4.25% policy rate with little price risk. Dry powder to " +
+        "rebalance into stocks if the correction deepens.",
       color: "#7dd3fc",
       risk: "Low",
     },
@@ -148,8 +151,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "Commodities / Gold",
       allocation: 5,
       rationale:
-        "Kept as a crisis hedge with low correlation to stocks and bonds, but cut from 7%: gold fell ~36% from its January record as " +
-        "the Fed hiked and the dollar strengthened, and TIPS now cover the inflation-hedging role more directly.",
+        "Kept as a crisis hedge with low correlation to stocks and bonds. Gold bounced in early December but remains well " +
+        "below its January record, and TIPS carry the direct inflation-hedging role.",
       color: "#fbbf24",
       risk: "Medium",
     },
@@ -160,8 +163,8 @@ export const PORTFOLIO_401K: PortfolioDefinition = {
       sector: "Real Estate",
       allocation: 4,
       rationale:
-        "Real-asset diversification and income. Cut from 7% because REITs are among the most rate-sensitive assets while the Fed is " +
-        "still hiking; a candidate to rebuild once the hiking cycle ends.",
+        "Real-asset diversification and income. Held at a small 4% because REITs are among the most rate-sensitive assets " +
+        "and the Fed has signalled more hikes.",
       color: "#a5b4fc",
       risk: "Medium",
     },

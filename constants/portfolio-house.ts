@@ -1,6 +1,10 @@
 /**
  * House Fund Portfolio — ~3–5 Year Horizon, Capital Preservation + Modest Growth
  *
+ * DECEMBER 14, 2026 — WEEKLY REFRESH (no allocation changes)
+ *   Fed now 4.00–4.25%. PEP: WSJ reports (Dec 12) the board is considering CEO replacements,
+ *   nothing announced. JNJ: 2027 EPS guide $10.90–11.10 came in below consensus.
+ *
  * ═══════════════════════════════════════════════════════════════════════════════════════
  * NOVEMBER 25, 2026 — FROM-SCRATCH REBUILD (human-requested)
  * ═══════════════════════════════════════════════════════════════════════════════════════
@@ -41,10 +45,9 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
   accentColor: "border-amber-500/40",
   cardGradient: "from-amber-500/10 to-transparent",
   description:
-    "Rebuilt Nov 25, 2026. Half the portfolio now sits in Treasuries — T-bills, short Treasuries and core bonds — because " +
-    "cash-like yields near 4% make it cheap to protect a 3–5 year goal while markets correct. The equity half is broad-market " +
-    "and dividend ETFs plus defensive stocks chosen for where they trade today: PEP and MCD, which have pulled back, rather " +
-    "than PG and KO, which the defensive rotation has already pushed near their highs.",
+    "Rebuilt on Nov 25, 2026 and refreshed Dec 14. Half the portfolio sits in Treasuries (T-bills, short Treasuries " +
+    "and core bonds) because cash-like yields above 4% make it cheap to protect a 3–5 year goal. The equity half is " +
+    "broad-market and dividend ETFs plus defensive stocks chosen for where they trade today.",
   promptsUsed: [
     "Prompt #5 — BlackRock Portfolio Builder (3–5 year allocation framework)",
     "Prompt #3 — Bridgewater Risk Assessment (drawdown & sequence-of-returns risk)",
@@ -59,8 +62,8 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "Treasury Bills",
       allocation: 21,
       rationale:
-        "New. Short-dated T-bills earn roughly the 3.75–4.00% policy rate with almost no price risk, and the yield rises if the Fed " +
-        "hikes again in December. For money with a 3–5 year deadline, this is the safest place to wait out the correction.",
+        "Short-dated T-bills earn roughly the 4.00–4.25% policy rate with almost no price risk, and the yield rises if " +
+        "the Fed hikes again in 2027. For money with a 3–5 year deadline, the safest place to wait.",
       color: "#fde68a",
       risk: "Low",
     },
@@ -71,8 +74,8 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "Short-Term Fixed Income",
       allocation: 15,
       rationale:
-        "1–3 year Treasuries lock in today's yields a little longer than T-bills with only modest rate risk. Raised from 12% to " +
-        "bridge the gap between cash-like SGOV and the longer-duration BND below.",
+        "1–3 year Treasuries lock in today's yields a little longer than T-bills with only modest rate risk, bridging " +
+        "cash-like SGOV and the longer-duration BND.",
       color: "#fbbf24",
       risk: "Low",
     },
@@ -95,8 +98,8 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "US Broad Market",
       allocation: 15,
       rationale:
-        "Broad market participation so the fund keeps pace with inflation over 3–5 years. The market is ~8% off its high, so this " +
-        "slice is being added at a modest discount; it stays capped at 15% because this money can't wait out a long bear market.",
+        "Broad market participation so the fund keeps pace with inflation over 3–5 years. The market is ~10% off its " +
+        "high; capped at 15% because this money can't wait out a long bear market.",
       color: "#b45309",
       risk: "Low",
     },
@@ -107,8 +110,7 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "Fixed Income",
       allocation: 14,
       rationale:
-        "Core bonds for ballast. Cut from 25% because its intermediate duration loses value if rates keep rising; most of that money " +
-        "moved into shorter T-bills and Treasuries above.",
+        "Core bonds for ballast. Kept moderate at 14% because intermediate duration loses value if rates keep rising.",
       color: "#f59e0b",
       risk: "Low",
     },
@@ -119,8 +121,8 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "Consumer Discretionary",
       allocation: 8,
       rationale:
-        "Franchise model: most revenue is recurring rent and royalties, not restaurant operating risk. ~17% off its high at ~21x " +
-        "forward and 47+ consecutive years of dividend growth — a defensive name at a reasonable price, not a stretched one.",
+        "Franchise model: most revenue is recurring rent and royalties. ~17% off its high at ~21x forward with a long " +
+        "dividend-growth record, a defensive name at a reasonable price.",
       color: "#fde047",
       risk: "Low",
     },
@@ -131,8 +133,9 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "Consumer Staples",
       allocation: 7,
       rationale:
-        "New. Snacks plus beverages, 50+ years of dividend increases, ~16% off its high at ~17x forward — the consumer-staples name " +
-        "the defensive rotation largely skipped. Replaces PG and KO, which are near their highs at 23–28x forward.",
+        "Snacks plus beverages with 50+ years of dividend increases, ~22% off its high at ~16x forward. The Wall Street " +
+        "Journal reported on Dec 12 that the board is considering CEO replacements; nothing has been announced. Held, and " +
+        "watched.",
       color: "#2563eb",
       risk: "Low",
     },
@@ -143,8 +146,9 @@ export const PORTFOLIO_HOUSE: PortfolioDefinition = {
       sector: "Healthcare / Defensive",
       allocation: 5,
       rationale:
-        "Dividend King with pharma and medtech diversification, and very low beta. Trimmed from 8% because it is ~6% off its high at " +
-        "~24x forward after the healthcare rotation — kept for stability, not value.",
+        "Dividend King with pharma and medtech diversification and low volatility. ~11% off its high at ~24x forward; its " +
+        "2027 earnings guide came in below expectations even as it raised its long-term growth target. Kept small, for " +
+        "stability.",
       color: "#ef4444",
       risk: "Low",
     },

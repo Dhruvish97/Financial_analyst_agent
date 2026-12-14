@@ -1,6 +1,26 @@
 /**
  * Aggressive Stocks Portfolio — Large Cap + Select Mid Cap
  *
+ * DECEMBER 14, 2026 — WEEKLY REFRESH (two allocation changes approved by the user)
+ *   MACRO     Fed hiked 25bp to 4.00–4.25% on Dec 9 (12-0); median 2027 dot 4.6% (was 4.1%).
+ *             S&P 500 ~10% off its high, Nasdaq ~15%. AI financing is tighter: Nscale paused an
+ *             Anthropic-linked West Virginia campus pending financing.
+ *   CHANGES   NVDA 10 → 6, TSM 12 → 13, CPRT (Copart) added at 3. AI-chip/power suppliers 35% → 32%.
+ *   NVDA      Delayed 10-Q (Dec 9) discloses material control weaknesses and SEC, DOJ and Commerce
+ *             inquiries; no restatement. Board investigation names Huang and ex-sales chief Puri.
+ *   HELD      AMZN (negative free cash flow) and META (only ~12% off its high) drew trim signals;
+ *             both were already sized down on Nov 25. Revisit next cycle.
+ *   PENDING   UNH 2027 guidance · NFLX earnings ~mid-Jan · CRUSH comments close Jan 19 ·
+ *             META Delaware share-class trial Apr 2027.
+ *
+ * NEW CANDIDATE SCREENING — December 14, 2026
+ *   ★ CPRT  ADDED         (7 Powers ~4/7; ~23% off high; no funded debt; DOJ AML probe closed)
+ *   ★ VRT   STRONG WATCH  (~55% off high; high data-center exposure)
+ *   ★ ASML  STRONG WATCH  (up from WATCH; ~34% off high; China export curbs unresolved)
+ *   ~ WATCH AMD, MU (earnings Dec 17), LLY, V, INTU, ISRG (new), BKNG (new)
+ *   ~ ON RADAR CRWD (~150x forward, Zscaler deal pending), ZTS (new)
+ *   − DROPPED ORCL (debt and OpenAI concentration), ALAB
+ *
  * ═══════════════════════════════════════════════════════════════════════════════════════
  * NOVEMBER 25, 2026 — FROM-SCRATCH REBUILD (human-requested; supersedes the lineup below)
  * ═══════════════════════════════════════════════════════════════════════════════════════
@@ -11,8 +31,8 @@
  *
  * Market backdrop (Nov 25, 2026):
  *   - Nasdaq ~18% below its Oct 6 peak at the Nov 20 low; S&P 500 in/near correction.
- *   - NVDA: Jensen Huang resigned Nov 12 (affair with a woman US intelligence suspects of
- *     spying for China), reinstated Nov 23; board probe still open; S&P CreditWatch
+ *   - NVDA: Jensen Huang resigned in November over a personal relationship that raised national
+ *     security questions, reinstated Nov 23; board probe still open; S&P CreditWatch
  *     Negative; House interview Dec 1. Stock ~39% off its high despite a record quarter.
  *   - Q3 earnings: GOOGL (−$9.1B), META (−$2.1B) and AMZN (TTM −$42B) all FCF-negative;
  *     only MSFT stayed FCF-positive. AI capex is now being funded with debt and equity.
@@ -340,12 +360,11 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
   accentColor: "border-red-500/40",
   cardGradient: "from-red-500/10 to-transparent",
   description:
-    "Rebuilt from scratch on Nov 25, 2026, after the AI-led correction (Nasdaq ~18% off its October peak). " +
-    "Every holding had to re-qualify on four tests: a durable moat (≥3/7 on Hamilton Helmer's 7 Powers), a real price reset " +
-    "(meaningfully off its 52-week high or at a below-normal forward P/E), a balance sheet that holds up in a rate-hiking, " +
-    "credit-stressed tape, and no unsized binary event. AI chip exposure is kept but deliberately smaller and tilted to the " +
-    "companies that get paid (TSM, NVDA, AVGO) rather than the ones borrowing to pay. Memory, high-multiple software and " +
-    "debt-funded AI names were left out; JPM, UNH, NFLX and ETN were added as non-AI-capex diversifiers.",
+    "Rebuilt from scratch on Nov 25, 2026 after the AI-led correction, and refreshed Dec 14. Every holding has to " +
+    "pass four tests: a durable moat (≥3/7 on Hamilton Helmer's 7 Powers), a real price reset, a balance sheet that " +
+    "holds up in a rate-hiking, credit-stressed tape, and no unsized binary event. NVIDIA was cut to 6% while its " +
+    "investigations are open, TSM raised to 13%, and Copart added as a diversifier outside AI spending. Direct " +
+    "AI-chip and power suppliers are now 32% of the portfolio.",
   promptsUsed: [
     "Prompt #17 — Moat Destroyer / 7 Powers (every holding ≥ 3/7)",
     "Prompt #18 — Behavioral Finance Bias Auditor (which drops are fear vs. fundamentals)",
@@ -362,11 +381,11 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Cloud & Enterprise AI",
       allocation: 12,
       rationale:
-        "7 Powers 7/7. The only one of the four big AI spenders still generating positive free cash flow ($18.6B in fiscal Q1 FY27, " +
-        "down 27% but positive), and it says it expects to stay FCF-positive for all of FY27. Azure grew 48% (fastest in two years) " +
-        "and is guided to 49–50% next quarter; Microsoft Cloud hit $63.9B (+30%). At ~$490 it is only ~12% off its high, so this is " +
-        "a quality anchor rather than a deep-value buy — it re-qualified because it is the hyperscaler least dependent on debt " +
-        "markets at a ~20x forward P/E.",
+        "7 Powers 7/7. The quality anchor: fiscal Q1 free cash flow was $18.6B while the other big cloud builders have " +
+        "been burning cash, and commercial backlog is $677B. At ~$440 it is ~21% off its high at ~21x forward earnings. " +
+        "It fell hard in early December on reports that OpenAI revenue is running below plan (not confirmed by OpenAI) " +
+        "and, separately, the EU designated Azure a gatekeeper under its Digital Markets Act. Held at 12% rather than " +
+        "added until the OpenAI exposure inside the backlog is clearer.",
       color: "#00a4ef",
       risk: "Low",
     },
@@ -375,12 +394,12 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "Taiwan Semiconductor (ADR)",
       type: "stock",
       sector: "Semiconductor Foundry",
-      allocation: 12,
+      allocation: 13,
       rationale:
-        "7 Powers 6/7 (scale, process power, cornered resource at the leading edge). The best way to own AI chips without betting " +
-        "on which designer wins: NVDA, AMD, AVGO's custom ASICs and Apple all fab here, and TSMC is reportedly raising prices ~10% " +
-        "next year. ~30% off its high at ~14.6x forward earnings. Main risks are geopolitical (Taiwan) and a capex digestion phase; " +
-        "Arizona expansion breaks ground Dec 4.",
+        "7 Powers 6/7 (scale, process power, leading-edge cornered resource). The way to own AI chips without betting on " +
+        "which designer wins. November revenue was NT$561.9B, up 63.5% year on year, and the company holds net cash. ~32% " +
+        "off its high at ~16x forward earnings. Raised from 12% to 13% using part of the NVIDIA trim. The main risk is " +
+        "Taiwan geopolitics, which position size has to cover.",
       color: "#9333ea",
       risk: "Medium",
     },
@@ -391,10 +410,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Internet & AI",
       allocation: 11,
       rationale:
-        "7 Powers 6/7. Cheapest mega-cap at ~14x trailing earnings, ~33% off its high after a Q3 miss and capex shock. Google Cloud " +
-        "revenue roughly doubled to $30.7B (36% margin) with a ~$561B backlog, and TPU system sales are now a real revenue line. " +
-        "The honest risk: free cash flow was −$9.1B in Q3 (second negative quarter) and long-term debt rose from $21.6B to $125B in " +
-        "a year, with 2027 capex guided to rise 'significantly'. Owned for the moat at a reset price, sized below MSFT because of the cash burn.",
+        "7 Powers 6/7. ~14x trailing earnings and ~34% off its high, with Google Cloud growing fast on a large contracted " +
+        "backlog and TPUs becoming a product line. The honest risk is cash: Q3 free cash flow was −$9.1B and capex is " +
+        "guided to rise again in 2027. Piper Sandler cut its target in December, citing ad spending moving away from " +
+        "search, while keeping an Overweight rating. Held below MSFT because of the cash burn.",
       color: "#4285f4",
       risk: "Medium",
     },
@@ -403,13 +422,13 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "NVIDIA Corporation",
       type: "stock",
       sector: "AI Semiconductors",
-      allocation: 10,
+      allocation: 6,
       rationale:
-        "7 Powers 6/7. The fundamentals are the strongest they have ever been — Q3 FY27 revenue $115.8B (+103%), Q4 guided to $130B, " +
-        "$28B returned to shareholders in one quarter — yet the stock is ~39% off its high at ~9x forward earnings. That discount is " +
-        "about governance, not demand: Jensen Huang resigned Nov 12 over an affair with a suspected foreign intelligence asset, was " +
-        "reinstated Nov 23 after government pressure, the board's investigation is still open, S&P put the company on CreditWatch " +
-        "Negative, and Huang faces a closed-door House interview Dec 1. Sized at half its old 20% weight for exactly that reason.",
+        "7 Powers 6/7. Demand is still strong and the stock is ~48% off its high at ~9x forward earnings, but the company " +
+        "now has open problems that cannot be sized from outside: its delayed 10-Q (Dec 9) discloses material weaknesses " +
+        "in internal controls and SEC, Justice and Commerce Department inquiries; the board is investigating CEO Jensen " +
+        "Huang and a former sales chief; and S&P has the rating on CreditWatch Negative. No restatement or findings have " +
+        "been announced. Cut from 10% to 6% until the investigations produce answers.",
       color: "#76b900",
       risk: "High",
     },
@@ -420,10 +439,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Cloud & E-Commerce",
       allocation: 9,
       rationale:
-        "7 Powers 6/7. AWS grew ~39% to ~$46B in Q3 — accelerating for a sixth straight quarter — with a ~$578B backlog and management " +
-        "guiding to 40%+ growth in both 2027 and 2028. ~15% off its high at ~22x forward. Like GOOGL and META, it is now spending more " +
-        "than it earns: trailing free cash flow swung to about −$42B on ~$220B of 2026 capex. Kept because AWS demand is visible and " +
-        "contracted; sized to reflect the cash burn.",
+        "7 Powers 6/7. AWS grew ~39% in Q3, accelerating, with a large contracted backlog. Only ~12% off its high at ~24x " +
+        "forward, and trailing free cash flow is about −$42B; it raised $13B through convertible notes on Dec 1. The EU " +
+        "has also designated AWS a Digital Markets Act gatekeeper. It drew a trim signal this cycle and is held at 9% for " +
+        "now, with cash flow as the thing to watch.",
       color: "#ff9900",
       risk: "Medium",
     },
@@ -434,10 +453,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Banking & Financials",
       allocation: 9,
       rationale:
-        "7 Powers 4/7 (scale, switching cost, brand). New, and a deliberate diversifier away from AI capex. ~14% off its high at " +
-        "~12x forward earnings with the strongest balance sheet in US banking. A rising-rate cycle (Fed held at 3.75–4.00% in October, " +
-        "a December hike is ~95% priced) supports net interest income. Risk: an extended hiking cycle eventually means higher " +
-        "unemployment and weaker consumer credit, which JPMorgan itself has flagged.",
+        "7 Powers 4/7 (scale, switching cost, brand). The diversifier away from AI capex: ~17% off its high at ~12x " +
+        "forward with a very strong balance sheet, and the Dec 9 hike to 4.00–4.25% supports net interest income. It " +
+        "guided 2027 expenses to $116–117B, above expectations. Risk: a longer hiking cycle weakens consumer credit, " +
+        "especially with November payrolls slightly negative.",
       color: "#a67c52",
       risk: "Low",
     },
@@ -448,10 +467,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Semiconductors & Software",
       allocation: 7,
       rationale:
-        "7 Powers 5/7 (custom-ASIC switching cost with Google/Meta, plus VMware recurring software). ~39% off its June high — formally " +
-        "a bear market — at ~15.5x forward earnings, after fiscal Q3 AI semiconductor revenue grew 221%. Analysts are trimming targets " +
-        "on an AI 'digestion phase' and margin pressure. Earnings land Dec 9, the same day as the Fed decision, so this is sized smaller " +
-        "and best built in stages rather than all at once.",
+        "7 Powers 5/7 (custom-chip switching costs plus VMware recurring software). Fiscal Q4 (Dec 9): revenue $35.4B " +
+        "(+97%), AI revenue $22.3B, Q1 guided to $38.7B, and the FY27 AI revenue outlook raised from $115B to $125B on " +
+        "the call, alongside a $20B buyback. ~29% off its high at ~18x forward. Several analysts trimmed targets anyway, " +
+        "reflecting worry about how customers finance AI. Held at 7%.",
       color: "#cc0000",
       risk: "High",
     },
@@ -462,10 +481,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Managed Healthcare",
       allocation: 7,
       rationale:
-        "7 Powers 4/7 (scale, Optum data, cornered provider network). New contrarian pick: ~25% off its high at ~14.7x forward after " +
-        "CMS proposed the 'CRUSH' Medicare Advantage audit rule on Nov 16 (industry-wide clawback est. ~$9B per payment year). The rule " +
-        "is only a proposal — comments run to Jan 19, 2027 and litigation killed a similar framework before — and TD Cowen upgraded to " +
-        "Buy afterward. Healthcare is also where defensive money is rotating. Binary risk: the 2027 guidance due before year-end.",
+        "7 Powers 4/7 (scale, Optum data, provider network). ~26% off its high at ~15x forward. The overhang is CMS's " +
+        "proposed 'CRUSH' Medicare Advantage audit rule: comments run to Jan 19, 2027 and UnitedHealth's share of the " +
+        "exposure is not yet quantified. 2027 guidance has not been issued as of this refresh. Held, not added, until " +
+        "both are clearer.",
       color: "#6366f1",
       risk: "High",
     },
@@ -476,10 +495,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Social Media & AI",
       allocation: 6,
       rationale:
-        "7 Powers 5/7 — the strongest consumer network effect anywhere, and the Muse AI assistant is a genuine product hit. ~22% off its " +
-        "high at ~17x forward. But it re-qualified only at a reduced size: Q3 free cash flow was about −$2.1B, it bought back no stock in " +
-        "the first nine months of 2026, it booked a ~$9.9B legal charge, and its plan to fund AI with a $60B non-voting Class C share " +
-        "program is reportedly being challenged in Delaware. Great business, shareholder-unfriendly financing.",
+        "7 Powers 5/7, the strongest consumer network effect, with the Muse assistant a real product hit. It rallied " +
+        "sharply into Dec 11 and is now only ~12% off its high at ~21x forward. Q3 free cash flow was slightly negative, " +
+        "2026 capex is $135–145B, and the plan to issue non-voting shares is paused pending a Delaware trial set for " +
+        "April 2027. Weakest price reset in the portfolio; held at 6% with a trim signal noted.",
       color: "#0866ff",
       risk: "Medium",
     },
@@ -490,10 +509,10 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Electrical & Power Infrastructure",
       allocation: 6,
       rationale:
-        "7 Powers 4/7 (scale, switching cost in utility/data-center electrical gear). New. ~33% off its high at ~19x forward — the sell-off " +
-        "came from the Nov 3 midterms and state data-center moratorium proposals, not results: Q3 beat on revenue and EPS, raised guidance, " +
-        "rolling orders +39%, backlog +33%, data-center orders reportedly +101%. Chosen over Vertiv because Eaton also sells into utilities, " +
-        "aerospace and industrial, so it is less exposed if data-center projects get cancelled (Q3 cancellations were reportedly the highest on record).",
+        "7 Powers 4/7 (scale and switching costs in electrical gear). ~33% off its high at ~20x forward after the " +
+        "midterm-driven sell-off, although Q3 beat and raised with strong orders and backlog. Sells to utilities, " +
+        "aerospace and industry as well as data centers. Wolfe Research downgraded it to Peer Perform on Dec 8; tighter " +
+        "AI financing is why it is held rather than added.",
       color: "#14b8a6",
       risk: "Medium",
     },
@@ -504,10 +523,9 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Streaming & Media",
       allocation: 6,
       rationale:
-        "7 Powers 5/7 (scale economies in content, global subscriber network). New, and outside the AI-capex trade entirely. ~46% off its " +
-        "high (~55% from the 2025 peak) at ~16x forward — the lowest multiple in years — after it trimmed its 2026 ad-revenue forecast " +
-        "to $2.7B and lost Warner Bros. to Paramount. Management is leaning in: a record ~$4.8B buyback in Q3 with ~$22B still authorized. " +
-        "Risk: the ad business keeps under-delivering and analysts keep cutting.",
+        "7 Powers 5/7 (content scale and a global subscriber base), outside the AI-spending trade. ~43% off its high at " +
+        "~17x forward, with a large buyback in place. Piper Sandler downgraded it on Dec 11 citing weaker engagement, so " +
+        "there is no adding before the mid-January earnings report.",
       color: "#f43f5e",
       risk: "Medium",
     },
@@ -518,12 +536,27 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       sector: "Enterprise Software",
       allocation: 5,
       rationale:
-        "7 Powers 4/7 (switching cost, CRM data lock-in). The one contrarian software slot. The 'SaaS-pocalypse' fear — AI agents replacing " +
-        "per-seat software — has pushed CRM ~27% off its high to ~12x forward earnings even though Agentforce passed $1.5B in annualized " +
-        "revenue (+240%) and free cash flow jumped 81% last quarter. This is the highest-risk name here: if AI labs really do capture CRM " +
-        "spending, the multiple is not a floor. Kept small on purpose.",
+        "7 Powers 4/7 (switching cost, CRM data lock-in). The contrarian software slot: ~39% off its high at ~11x forward " +
+        "earnings with strong free cash flow. Fiscal Q3 (Dec 2) revenue was $11.6B (+13%, including Informatica) and " +
+        "current backlog grew 14%, but the margin outlook was cut and the stock fell on the report. The risk is " +
+        "unchanged: AI agents may erode per-seat software. Kept small on purpose.",
       color: "#38bdf8",
       risk: "High",
+    },
+    {
+      ticker: "CPRT",
+      name: "Copart Inc.",
+      type: "stock",
+      sector: "Auto Salvage Marketplaces",
+      allocation: 3,
+      rationale:
+        "7 Powers ~4/7 (network effects between insurers and buyers, scale, and yard land that is hard to replicate). New " +
+        "on Dec 14 as a diversifier unrelated to AI spending: ~23% off its high at about 20x forward earnings, with no " +
+        "funded debt and the Justice Department's anti-money-laundering probe closed. The catch: fiscal Q1 earnings " +
+        "missed and US insurance units fell 7.1% after a lost customer, and large buybacks are drawing down cash. Kept " +
+        "small.",
+      color: "#eab308",
+      risk: "Medium",
     },
   ],
 };

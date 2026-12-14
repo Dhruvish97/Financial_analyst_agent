@@ -23,117 +23,119 @@ export interface CandidateScreening {
 }
 
 export const CANDIDATE_SCREENING: CandidateScreening[] = [
-  // ── Nov 25, 2026 from-scratch rebuild: names that were researched but did NOT make the
-  //    portfolios, with what would change the verdict. Replaces the prior US list.
+  // ── Dec 14, 2026 weekly refresh: US names researched but not held.
   {
     ticker: "VRT",
     name: "Vertiv Holdings",
     market: "us",
     label: "STRONG WATCH",
-    date: "2026-11-25",
+    date: "2026-12-14",
     rationale:
-      "Biggest gap between fundamentals and price in the screen: Q3 revenue +61% to ~$4.3B, adjusted operating margin 25.2%, " +
-      "guidance raised across the board — yet the stock is ~54% off its high at ~18x forward after the Nov 3 midterms brought " +
-      "state data-center moratorium proposals. Not owned (ETN was chosen instead) because Vertiv is far more concentrated in " +
-      "data centers, where Q3 project cancellations were reportedly the highest on record. Would move up if moratorium " +
-      "proposals stall at the state level.",
+      "~55% off its high at ~19x forward with net cash and strong Q3 orders. Passes the four tests at starter size, but " +
+      "is far more concentrated in data centers than ETN, which matters while AI financing is tightening. Would move up " +
+      "if project pauses and state moratoriums stop spreading.",
+  },
+  {
+    ticker: "ASML",
+    name: "ASML Holding",
+    market: "us",
+    label: "STRONG WATCH",
+    date: "2026-12-14",
+    rationale:
+      "Up from WATCH. Monopoly in EUV lithography, ~34% off its high at ~21x forward. The open question is China: " +
+      "proposed export curbs sit in a defense bill that failed a House procedural vote on Dec 10. Its balance sheet was " +
+      "not re-checked this cycle.",
   },
   {
     ticker: "AMD",
     name: "Advanced Micro Devices",
     market: "us",
     label: "WATCH",
-    date: "2026-11-25",
+    date: "2026-12-14",
     rationale:
-      "Executing well: Q3 revenue $13.4B (+45%), data center $8.5B (+97%) on the MI450/Helios ramp, Q4 guided to ~$17B. " +
-      "~38% off its high. Left out because at ~23x forward it is still more than twice NVDA's ~9x, and the OpenAI/Meta " +
-      "warrants (up to ~320M shares) mean real dilution plus a growing non-cash GAAP charge. Would qualify on a lower price " +
-      "or if NVDA's governance problem worsens.",
+      "~36% off its high at ~28x forward, still about three times NVDA's multiple, with customer concentration in " +
+      "OpenAI that is hard to size. Would qualify on a lower price.",
   },
   {
     ticker: "MU",
     name: "Micron Technology",
     market: "us",
     label: "WATCH",
-    date: "2026-11-25",
+    date: "2026-12-14",
     rationale:
-      "The memory caution case. ~52% off its high at ~3x forward earnings — a P/E that low on a cyclical usually means the " +
-      "market expects peak earnings. Bulls: 2027 HBM is largely sold out and JPMorgan sees shortages through 2028. Bears: " +
-      "Chinese capacity (CXMT), slowing DRAM contract increases, and the fact that memory is the first link cut when AI " +
-      "buyers slow spending. Revisit after earnings (~Dec 17) and Q1 2027 DRAM contract prices.",
-  },
-  {
-    ticker: "ASML",
-    name: "ASML Holding",
-    market: "us",
-    label: "WATCH",
-    date: "2026-11-25",
-    rationale:
-      "Monopoly on EUV lithography, ~35% off its high at ~21x forward. Left out to avoid stacking more semiconductor-capex " +
-      "exposure on top of TSM/NVDA/AVGO, and because chip-equipment spending is cyclical and export-control sensitive (BIS " +
-      "proposed new remote-access chip rules Nov 16). Would qualify as a replacement if a chip holding is trimmed.",
+      "~40% off its high at a very low forward multiple that looks like peak-cycle earnings. Earnings are due around " +
+      "Dec 17 and Bernstein downgraded on Dec 7, expecting DRAM to peak within about a year. No buying before the " +
+      "report.",
   },
   {
     ticker: "LLY",
     name: "Eli Lilly",
     market: "us",
     label: "WATCH",
-    date: "2026-11-25",
+    date: "2026-12-14",
     rationale:
-      "Arguably the highest-quality growth company outside tech, and a defensive-rotation favorite. Not owned only because it " +
-      "never pulled back — ~6% off its high at ~27x forward. A 15%+ pullback without a pipeline problem would make it a buy.",
+      "High-quality growth and defensive, with strong retatrutide data and a $30B buyback in December, but only ~7% off " +
+      "its high at ~29x forward. Fails only the price test.",
   },
   {
     ticker: "V",
     name: "Visa Inc.",
     market: "us",
     label: "WATCH",
-    date: "2026-11-25",
+    date: "2026-12-14",
     rationale:
-      "Wide-moat payments network with US purchase volume still growing ~10%. Like LLY, it failed only the price test — ~4% " +
-      "off its high at ~25x forward. A candidate for any portfolio that wants more defense if it corrects.",
-  },
-  {
-    ticker: "CRWD",
-    name: "CrowdStrike",
-    market: "us",
-    label: "WATCH",
-    date: "2026-11-25",
-    rationale:
-      "Removed from the portfolios in the rebuild. Best-in-class security platform with record net-new ARR, but ~127x forward " +
-      "earnings is too much multiple to carry while the Fed is hiking. A buy at a meaningfully lower multiple.",
+      "Wide-moat payments network, only ~3% off its high at ~29x forward, with a large swipe-fee settlement still " +
+      "awaiting a court ruling. Fails the price test.",
   },
   {
     ticker: "INTU",
     name: "Intuit",
     market: "us",
-    label: "ON RADAR",
-    date: "2026-11-25",
+    label: "WATCH",
+    date: "2026-12-14",
     rationale:
-      "~60% off its high at ~10x forward — cheap, but the business is visibly being hit: FY27 growth guided down to 9–10% and " +
-      "another revenue-forecast cut Nov 20, with management citing a faster shift to AI tools. Peers H&R Block and ADP are up " +
-      "this year, so this looks company-specific. Needs a guidance stabilization before it qualifies.",
+      "Up from ON RADAR. ~59% off its high at ~12x forward and it expanded an Anthropic partnership. AI disruption cut " +
+      "its FY27 growth guide, and the balance sheet was not re-checked, so it is not yet a buy.",
   },
   {
-    ticker: "ORCL",
-    name: "Oracle",
+    ticker: "ISRG",
+    name: "Intuitive Surgical",
     market: "us",
-    label: "ON RADAR",
-    date: "2026-11-25",
+    label: "WATCH",
+    date: "2026-12-14",
     rationale:
-      "~58% off its high at ~9x forward, with a ~$638B backlog — but S&P has it at BBB-, one notch above junk, its 5-year CDS " +
-      "is ~316bp, and roughly half the backlog depends on OpenAI. In a credit-led sell-off this is the riskiest way to own AI " +
-      "infrastructure. Watching for a stabilized rating outlook.",
+      "New. Surgical robotics with switching costs, scale and process power, ~33% off its high at ~33x forward, below " +
+      "its long-run average. Still pricey, with Medtronic a rising competitor.",
   },
   {
-    ticker: "ALAB",
-    name: "Astera Labs",
+    ticker: "BKNG",
+    name: "Booking Holdings",
+    market: "us",
+    label: "WATCH",
+    date: "2026-12-14",
+    rationale:
+      "New. ~30% off its high at ~13x forward with network-effect and scale moats. Held back by AI-agent " +
+      "disintermediation risk, an EU appeal and a soft room-night guide.",
+  },
+  {
+    ticker: "CRWD",
+    name: "CrowdStrike",
     market: "us",
     label: "ON RADAR",
-    date: "2026-11-25",
+    date: "2026-12-14",
     rationale:
-      "Removed from STRONG WATCH. ~62% off its high — small, high-multiple AI names fell hardest in the risk-off move, as " +
-      "expected. Still ~26x forward. Fundamentals were strong as of Q2; revisit once AI credit spreads stop widening.",
+      "Down from WATCH. Strong platform, but ~150x forward earnings while the Fed is hiking, with a pending all-stock " +
+      "acquisition of Zscaler announced Nov 23.",
+  },
+  {
+    ticker: "ZTS",
+    name: "Zoetis",
+    market: "us",
+    label: "ON RADAR",
+    date: "2026-12-14",
+    rationale:
+      "New. Animal-health leader ~39% off its high at ~13x forward, but demand and competition pressure run into 2027 " +
+      "and it carries about $9B of debt.",
   },
   {
     ticker: "ITC",

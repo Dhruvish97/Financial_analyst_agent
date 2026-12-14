@@ -23,6 +23,24 @@ export interface ResearchLogEntry {
 // Newest first.
 export const RESEARCH_LOG: ResearchLogEntry[] = [
   {
+    date: "2026-12-14",
+    scope: "multi",
+    title: "Fed hikes again; NVIDIA trimmed and Copart added",
+    summary:
+      "The Fed raised rates and signalled more in 2027, and AI financing tightened further. NVIDIA was cut in both " +
+      "growth portfolios while its investigations are open, Copart was added as a diversifier outside AI spending, and " +
+      "the two defensive portfolios were left unchanged.",
+    highlights: [
+      "Fed hiked 25bp to 4.00–4.25% (12-0); median 2027 projection rose from 4.1% to 4.6%",
+      "Aggressive Growth: NVDA 10 → 6, TSM 12 → 13, Copart (CPRT) added at 3; AI-chip and power suppliers 35% → 32%",
+      "Tax-Free Growth: NVDA 8 → 5, VOO 16 → 19",
+      "NVIDIA's delayed 10-Q discloses material control weaknesses and SEC, Justice and Commerce inquiries; no restatement",
+      "Broadcom raised its FY27 AI revenue outlook to $125B; TSMC November revenue rose 63.5%",
+      "AMZN and META drew trim signals but are held for now",
+      "Watchlist: ASML up to STRONG WATCH, ISRG, BKNG and ZTS added, ORCL and ALAB dropped",
+    ],
+  },
+  {
     date: "2026-11-25",
     scope: "multi",
     title: "From-scratch rebuild after the AI correction",

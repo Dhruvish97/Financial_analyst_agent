@@ -99,6 +99,7 @@ export const TICKER_SECTOR: Record<string, string> = {
   MELI: "Consumer Growth",
   LULU: "Consumer Growth",
   NFLX: "Consumer Growth",
+  CPRT: "Consumer Growth",
   TSLA: "Consumer Growth",
 
   // Healthcare / Healthcare Innovation
