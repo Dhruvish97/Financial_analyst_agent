@@ -46,8 +46,7 @@ export default function ResearchLogPage() {
         </h1>
         <p className="text-base max-w-2xl leading-relaxed" style={{ color: "rgba(255,255,255,0.45)" }}>
           A timeline of every dated research cycle across the model portfolios — what changed,
-          and why. Full narrative detail lives in the header comments of each portfolio&apos;s
-          constants file; this is the distilled, browsable version.
+          and why.
         </p>
       </div>
 

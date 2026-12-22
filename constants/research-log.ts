@@ -1,10 +1,8 @@
 // ── Research Changelog ───────────────────────────────────────────────────────
 //
-// A structured, browsable timeline of the dated header-comment blocks that already
-// live inside constants/portfolio-stocks.ts, constants/india-stocks.ts, and
-// constants/portfolio-roth-ira.ts. Those comments remain the source of truth for
-// full research detail; this file distills each cycle into a short entry for the
-// /research-log page.
+// The permanent, browsable timeline of every research cycle, shown on the
+// /research-log page. Header comments in the portfolio files carry the detail for
+// the current lineup only; older notes are in git history.
 //
 // Every weekly research refresh (see CLAUDE.md → Weekly Research Refresh) that
 // stamps a new dated header block must append one entry here too, or this page

@@ -1,7 +1,7 @@
 /**
  * Crypto Portfolio — 2029 Cycle Opportunity Set
  *
- * DECEMBER 22, 2026 — REBUILD + 2029 SELL TARGETS (user-requested; supersedes the lineups below)
+ * DECEMBER 22, 2026 — REBUILD + 2029 SELL TARGETS (user-requested)
  *   MARKET    BTC ~$45K, ~64% below its $126.2K peak (Oct 6, 2025); bear-market low so far $40,864
  *             (Dec 5). ETH ~70% and SOL ~80% below their peaks. Drivers: Fed hikes (now
  *             4.00–4.25%), ~$7.7B of 2026 spot-BTC ETF outflows, and a Dec 2 NSA advisory urging a
@@ -30,103 +30,6 @@
  *   ~ BNB     WATCH     (resilient, but tied to one exchange)
  *   ~ XRP     ON RADAR  (high valuation relative to network activity; ETF outflows)
  *   ~ TAO     ON RADAR  (AI-compute theme; no fundamentals verified this cycle)
- *
- * HISTORY — prior notes (superseded by the block above):
- *
- * Crypto Portfolio — 2-4 Year Long-Term Opportunity Set
- *
- * Unlike the equity portfolios, this file had never been through a dated research cycle —
- * the original lineup was generic, undated placeholder text. This header comment starts
- * that practice: every future refresh should append a dated block below, exactly like
- * constants/portfolio-stocks.ts, rather than silently rewriting rationale in place.
- *
- * Framework: same moat-style lens as the equity side (network effects, switching cost,
- * cornered resource) translated to crypto-native terms — validator/developer network
- * effects, institutional integration depth, and tokenomics/security risk — applied with a
- * 2-4 year holding horizon rather than a trading view.
- *
- * September 5, 2026 rebuild (research update — first dated cycle for this file):
- *   ~ BTC reduced 40→35%   (still the core anchor — US Strategic Bitcoin Reserve, $564B
- *                            cumulative spot-ETF inflows, growing corporate treasury
- *                            allocations — trimmed slightly to fund the LINK increase below)
- *   ~ ETH held at 25%      (2026 roadmap: Glamsterdam + Hegotá upgrades targeting higher
- *                            throughput and L1 hardening; staked-ETH ETF launched; >30% of
- *                            supply now staked; SEC/CFTC jointly classified ETH a digital
- *                            commodity, confirming staking isn't a securities offering)
- *   ~ SOL reduced 15→12%   (Firedancer validator client live on mainnet since Dec 2025, but
- *                            only ~20%+ of validators had adopted it by Q2 2026 — full
- *                            network adoption still 12-24 months out; Alpenglow finality
- *                            upgrade targeting ~150ms finality possible Q3 2026. Real
- *                            progress, but the thesis is still mid-rollout, not proven)
- *   + LINK increased 7→15% (the strongest concrete 2-4yr institutional moat found this
- *                            cycle: Circle's Arc network goes live Sep 16, 2026 with
- *                            Chainlink as its official oracle/connectivity partner; DTCC —
- *                            the world's largest securities clearinghouse — is slated to
- *                            begin tokenizing DTC-custodied assets on Chainlink
- *                            infrastructure in H2 2027; a SWIFT messaging bridge connects
- *                            CCIP to traditional banking rails; Charles Schwab added LINK
- *                            to its retail platform Aug 30. This is the "picks and shovels"
- *                            bet on the broader real-world-asset tokenization supercycle)
- *   ~ AVAX held at 8%      (subnets increasingly used by institutions for tokenized bonds,
- *                            equity, and private funds; Charles Schwab added AVAX trading
- *                            Aug 29; Helicon mainnet upgrade planned for validator/staking
- *                            economics — steady story, no change in conviction)
- *   − INJ removed (was 5%) (an Aug 31, 2026 exploit drained ~$4.9M via a market-ID collision
- *                            in binary-options settlement logic; the team halted block
- *                            production for ~4 hours and initially characterized it publicly
- *                            as a routine "upgrade" rather than an incident response, which
- *                            multiple outlets disputed once the exploit details surfaced. No
- *                            full postmortem has been published as of this refresh. Native
- *                            INJ and staked assets were not directly drained, but the
- *                            transparency question is itself a governance red flag — a poor
- *                            fit for a multi-year, high-conviction slot)
- *   + ONDO added 5%        (new — a pure-play on real-world-asset tokenization, the single
- *                            most explosive theme found this cycle: on-chain RWA value grew
- *                            from ~$5.5B in early 2025 to ~$30B by mid-2026, led by
- *                            BlackRock, JPMorgan, and Franklin Templeton. Ondo's TVL has
- *                            crossed $3B, its OUSG product holds BlackRock BUIDL shares
- *                            directly, and it has a $200M seed deal with State Street and
- *                            Galaxy Asset Management for a new tokenized fund (SWEEP).
- *                            Confirmed tradable as ONDO-USD (#45 crypto by market cap).
- *                            Sized small — a Jan 2026 token unlock added ~1.94B ONDO to
- *                            circulating supply, a real dilution risk — this fills INJ's
- *                            former satellite slot rather than adding net risk)
- *
- * NEW CANDIDATE SCREENING — September 5, 2026:
- *   ~ TAO (Bittensor)  ON RADAR  (AI x crypto compute-market thesis; mentioned alongside
- *                                 SOL/LINK in long-term-pick roundups this cycle, but no
- *                                 concrete institutional integration comparable to LINK's
- *                                 found yet — watching, not adding)
- *   ~ XRP              ON RADAR  (payments/settlement thesis persists but didn't surface a
- *                                 new 2-4yr catalyst this cycle beyond what's already priced)
- *
- * September 27, 2026 refresh (research update — no allocation changes; ONDO flagged for
- * human review):
- *   ~ Market backdrop  (Broad crypto rally this cycle: BTC broke back above $84,000 —
- *                        its highest since Jan 31 — on continued ETF/institutional buying;
- *                        ETH ~$2,692; SOL ~$122, +4.5% in a day. Unrelated to any portfolio
- *                        holding, a ~$350M hot-wallet hack hit exchange Bitget — a reminder
- *                        of exchange-custody risk generally, not a flag on any coin held here)
- *   ~ LINK confirmed   (Circle's Arc mainnet launched on schedule Sep 16 with Chainlink live
- *                        from day one — Data Streams went live Sep 15, CCIP Sep 16 — and
- *                        founding validators/participants include BlackRock, DTCC, Visa,
- *                        Mastercard, and ICE. The single biggest thesis point from last
- *                        cycle's increase has now actually happened, not just been
- *                        announced)
- *   ~ AVAX price note  (AVAX trading ~$11 as of late September — down materially from
- *                        multi-year highs; the institutional-subnet thesis is about 2-4yr
- *                        adoption, not near-term price, but flagging the move for the record)
- *   ! ONDO flagged for human review (hold at 5%) — a real governance problem has surfaced
- *     since this was added three weeks ago: founder Nathan Allman died in May 2026, and a
- *     corporate-control fight became public Sep 24 — his estate alleges CEO Ian De Bode
- *     improperly assumed control of the company. This is the same category of red flag
- *     that got INJ removed last cycle (a transparency/governance question on a small,
- *     high-conviction satellite position). Partially offsetting: Ondo and BlackRock jointly
- *     launched "Ondo Intelligent Portfolios" (three tokenized, BlackRock-model portfolios)
- *     on Sep 24 — a genuine positive catalyst landing the same week as the governance
- *     story. Not removed this cycle — the position is already small and the BlackRock
- *     product news is real — but this is now a live governance risk a human should weigh,
- *     not a settled thesis.
  */
 
 import { CryptoHolding } from "@/types/portfolio";

@@ -2,9 +2,8 @@
 //
 // The structured, current-cycle counterpart to the "NEW CANDIDATE SCREENING" prose
 // blocks in constants/portfolio-stocks.ts and constants/india-stocks.ts' header
-// comments. Those comments remain the source of truth for the full research
-// narrative and history; this file holds only the LATEST cycle's entries in a
-// machine-readable shape so the /watchlist page has something to render.
+// comments. This file holds only the LATEST cycle's entries in a machine-readable
+// shape so the /watchlist page has something to render.
 //
 // Every weekly research refresh (see CLAUDE.md → Weekly Research Refresh) that
 // screens new candidates must update this file, not just the header comment,
@@ -92,10 +91,10 @@ export const CANDIDATE_SCREENING: CandidateScreening[] = [
     name: "Intuit",
     market: "us",
     label: "WATCH",
-    date: "2026-12-14",
+    date: "2026-12-22",
     rationale:
-      "Up from ON RADAR. ~59% off its high at ~12x forward and it expanded an Anthropic partnership. AI disruption cut " +
-      "its FY27 growth guide, and the balance sheet was not re-checked, so it is not yet a buy.",
+      "~59% off its high at ~11x forward. The balance sheet checks out: ~$5B of cash against ~$8B of debt, with ~$7B a " +
+      "year of free cash flow. But AI disruption cut its FY27 growth guide, so it is not a buy until growth steadies.",
   },
   {
     ticker: "ISRG",

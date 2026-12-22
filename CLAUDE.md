@@ -222,6 +222,8 @@ The refresh then:
    current numbers, and stamps the month in each file's header comment.
    **Also append one entry to `constants/research-log.ts`** (the structured data
    behind the `/research-log` page) summarizing this cycle's changes.
+   **Keep header comments to the current lineup only** — delete dated blocks from before
+   the last full rebuild; git history and the research log preserve them.
 5. Runs `npm test` and `npm run build` before committing.
 
 **Never changed by a refresh:** tickers, company names, colors, or allocation
