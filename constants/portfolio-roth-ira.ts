@@ -1,8 +1,8 @@
 /**
  * Roth IRA Portfolio — Semi Short Term, Moderately Aggressive
  *
- * DECEMBER 22, 2026 — WEEKLY REFRESH (no allocation changes)
- *   NVDA and AMZN flagged for a human sizing decision; UNH 2027 guidance beat. See
+ * DECEMBER 22, 2026 — WEEKLY REFRESH (allocation changes approved by the user)
+ *   NVDA 5 → 3, AMZN 8 → 6, VOO 19 → 23. UNH 2027 guidance beat. See
  *   constants/portfolio-stocks.ts for detail.
  *
  * DECEMBER 14, 2026 — WEEKLY REFRESH (allocation change approved by the user)
@@ -113,9 +113,8 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
   cardGradient: "from-green-500/10 to-transparent",
   description:
     "Rebuilt on Nov 25, 2026 and refreshed Dec 22. A tax-free account is a good place to buy long-duration growth on " +
-    "sale, so this portfolio leans into the correction through a broad-index core (VOO + QQQ, 33%) rather than " +
-    "concentrated single names. NVIDIA was cut to 5% while its investigations are open, with the difference moved " +
-    "into the S&P 500 fund.",
+    "sale, so this portfolio leans into the correction through a broad-index core (VOO + QQQ, 37%) rather than " +
+    "concentrated single names. NVIDIA and Amazon were trimmed, with the difference moved into the S&P 500 fund.",
   promptsUsed: [
     "Prompt #17 — Moat Destroyer / 7 Powers (every single-stock holding ≥ 3/7)",
     "Prompt #5  — BlackRock Portfolio Builder (index core vs. single-name satellite split)",
@@ -129,11 +128,11 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       name: "Vanguard S&P 500 ETF",
       type: "etf",
       sector: "ETF — S&P 500",
-      allocation: 19,
+      allocation: 23,
       rationale:
         "The core. The S&P 500 fund is ~7% off its high and includes the healthcare, financial and defensive sectors " +
         "that have held up better than AI names. In a Roth, low-turnover index exposure bought during a correction " +
-        "compounds untaxed.",
+        "compounds untaxed. Raised from 19% to 23% with the money taken out of NVIDIA and Amazon.",
       color: "#22c55e",
       risk: "Low",
     },
@@ -193,11 +192,11 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       name: "NVIDIA Corporation",
       type: "stock",
       sector: "AI Semiconductors",
-      allocation: 5,
+      allocation: 3,
       rationale:
-        "7 Powers 6/7 at ~8x forward, ~44% off its high. S&P cut its credit rating to AA- on Dec 22 over internal-" +
-        "control weaknesses, New York's attorney general opened a civil inquiry, and Congress passed a bill limiting " +
-        "its China exports. Held at 5% and flagged for a further trim decision.",
+        "7 Powers 6/7 at ~8x forward, ~44% off its high. S&P cut its credit rating to AA- on Dec 22 over " +
+        "internal-control weaknesses, New York's attorney general opened a civil inquiry, and Congress passed a bill " +
+        "limiting its China exports. Cut from 5% to 3%.",
       color: "#76b900",
       risk: "High",
     },
@@ -206,11 +205,11 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       name: "Amazon.com Inc.",
       type: "stock",
       sector: "Cloud & E-Commerce",
-      allocation: 8,
+      allocation: 6,
       rationale:
         "7 Powers 6/7. AWS grew ~39% in Q3 with a large contracted backlog, but the stock is back to only ~5% off its " +
         "high while free cash flow stays deeply negative. No dividend, so all of the return compounds inside the " +
-        "Roth. Flagged for a trim decision.",
+        "Roth. Trimmed from 8% to 6%.",
       color: "#ff9900",
       risk: "Medium",
     },

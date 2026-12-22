@@ -1,12 +1,13 @@
 /**
  * Aggressive Stocks Portfolio — Large Cap + Select Mid Cap
  *
- * DECEMBER 22, 2026 — WEEKLY REFRESH (no allocation changes; three flags for a human decision)
+ * DECEMBER 22, 2026 — WEEKLY REFRESH (allocation changes approved by the user)
  *   MACRO     S&P 500 ~7% and Nasdaq-100 ~12% off their highs after a strong Dec 17–21 rally. Congress
  *             passed the Export Controls Modernization Act (House 331-0, Dec 21), limiting advanced
  *             AI-chip exports to China; awaiting the President's signature.
- *   FLAG      NVDA (6%): S&P cut to AA-, NY attorney general inquiry, export bill. Consider a trim.
- *   FLAG      AMZN (9%) and META (6%): ~5–6% off highs, so neither passes the price-reset test now.
+ *   TRIMMED   NVDA 6 → 4 (S&P cut to AA-, NY attorney general inquiry, export bill); AMZN 9 → 7 and
+ *             META 6 → 4 (~5–6% off highs, so neither passes the price-reset test now).
+ *   ADDED TO  MSFT 12 → 14, JPM 9 → 11, UNH 7 → 8, CPRT 3 → 4. AI-chip/power suppliers 32% → 30%.
  *   UPDATED   UNH 2027 guidance above $23.50 a share (ahead of estimates); CRM cut to sell at KeyBanc.
  *   SCREEN    + UBER, VEEV to WATCH; + FICO to ON RADAR. NKE rejected (revenue shrinking, Morningstar
  *             cut its moat to narrow). MU stays WATCH after a post-earnings drop.
@@ -371,11 +372,11 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
   accentColor: "border-red-500/40",
   cardGradient: "from-red-500/10 to-transparent",
   description:
-    "Rebuilt from scratch on Nov 25, 2026 after the AI-led correction, and refreshed Dec 22 with no allocation changes. " +
-    "Every holding has to pass four tests: a durable moat (≥3/7 on Hamilton Helmer's 7 Powers), a real price reset, a " +
-    "balance sheet that holds up while rates rise, and no unsized binary event. AMZN and META have rallied back near " +
-    "their highs and NVIDIA's troubles grew, so all three are flagged for a sizing decision. Direct AI-chip and power " +
-    "suppliers are 32% of the portfolio.",
+    "Rebuilt from scratch on Nov 25, 2026 after the AI-led correction, and refreshed Dec 22. Every holding has to pass " +
+    "four tests: a durable moat (≥3/7 on Hamilton Helmer's 7 Powers), a real price reset, a balance sheet that holds up " +
+    "while rates rise, and no unsized binary event. NVIDIA was trimmed as its troubles grew, and Amazon and Meta after " +
+    "rallying back near their highs; the money went to Microsoft, JPMorgan, UnitedHealth and Copart. Direct AI-chip and " +
+    "power suppliers are 30% of the portfolio.",
   promptsUsed: [
     "Prompt #17 — Moat Destroyer / 7 Powers (every holding ≥ 3/7)",
     "Prompt #18 — Behavioral Finance Bias Auditor (which drops are fear vs. fundamentals)",
@@ -390,13 +391,13 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "Microsoft Corporation",
       type: "stock",
       sector: "Cloud & Enterprise AI",
-      allocation: 12,
+      allocation: 14,
       rationale:
         "7 Powers 7/7. The quality anchor: fiscal Q1 free cash flow was $18.6B while the other big cloud builders " +
         "have been burning cash, and commercial backlog is $677B. At ~$458 it is ~18% off its high at ~19x forward " +
         "earnings, having recovered part of its early-December drop in last week's tech rally. Open question: reports " +
         "that OpenAI revenue is running below plan (not confirmed by OpenAI), which matters because OpenAI is a large " +
-        "part of the backlog.",
+        "part of the backlog. Raised from 12% to 14% because it funds its own AI spending.",
       color: "#00a4ef",
       risk: "Low",
     },
@@ -434,13 +435,13 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "NVIDIA Corporation",
       type: "stock",
       sector: "AI Semiconductors",
-      allocation: 6,
+      allocation: 4,
       rationale:
         "7 Powers 6/7, ~44% off its high at ~8x forward earnings, and demand is still strong. But the list of " +
         "problems grew this week: S&P cut its credit rating from AA to AA- on Dec 22 with a negative outlook, citing " +
         "internal-control weaknesses; New York's attorney general has opened a civil inquiry; and Congress passed a " +
         "bill banning exports of its advanced chips to China (not yet signed). S&P still calls its finances strong. " +
-        "Held at 6% and flagged for a further trim decision.",
+        "Cut from 6% to 4% until the investigations produce answers.",
       color: "#76b900",
       risk: "High",
     },
@@ -449,12 +450,11 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "Amazon.com Inc.",
       type: "stock",
       sector: "Cloud & E-Commerce",
-      allocation: 9,
+      allocation: 7,
       rationale:
         "7 Powers 6/7. AWS grew ~39% in Q3, accelerating, with a large contracted backlog. The stock has rallied to " +
         "only ~5% off its high at ~25x forward, so it no longer passes the price-reset test, while free cash flow is " +
-        "still deeply negative and it raised $13B in convertible notes on Dec 1. The trim signal from Dec 14 is now " +
-        "stronger; held at 9% pending a decision.",
+        "still deeply negative and it raised $13B in convertible notes on Dec 1. Trimmed from 9% to 7%.",
       color: "#ff9900",
       risk: "Medium",
     },
@@ -463,12 +463,12 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "JPMorgan Chase & Co.",
       type: "stock",
       sector: "Banking & Financials",
-      allocation: 9,
+      allocation: 11,
       rationale:
         "7 Powers 4/7 (scale, switching cost, brand). The diversifier away from AI capex: ~16% off its high at ~12x " +
         "forward with a very strong balance sheet, and rates at 4.00–4.25% support net interest income. It guided " +
         "2027 expenses to $116–117B, above expectations. Risk: a longer hiking cycle weakens consumer credit, " +
-        "especially with November payrolls slightly negative.",
+        "especially with November payrolls slightly negative. Raised from 9% to 11% to add weight outside AI.",
       color: "#a67c52",
       risk: "Low",
     },
@@ -491,13 +491,13 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "UnitedHealth Group",
       type: "stock",
       sector: "Managed Healthcare",
-      allocation: 7,
+      allocation: 8,
       rationale:
         "7 Powers 4/7 (scale, Optum data, provider network). The big open question was answered well: on Dec 15 it " +
         "guided 2027 adjusted earnings above $23.50 a share, slightly ahead of estimates, with operating cash flow " +
         "above $25B, and raised its 2026 outlook to about $20.75. Revenue guidance ($457B+) was below estimates. " +
         "Still ~25% off its high at ~15x forward because the proposed CRUSH Medicare Advantage audit rule is " +
-        "unresolved; comments close Jan 19.",
+        "unresolved; comments close Jan 19. Raised from 7% to 8% now that guidance is known.",
       color: "#6366f1",
       risk: "High",
     },
@@ -506,12 +506,12 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "Meta Platforms Inc.",
       type: "stock",
       sector: "Social Media & AI",
-      allocation: 6,
+      allocation: 4,
       rationale:
         "7 Powers 5/7, the strongest consumer network effect, with the Muse assistant a real product hit. The rally " +
         "has taken it to only ~6% off its high at ~21x forward, so it no longer passes the price-reset test. 2026 " +
         "capex is $135–145B, and the plan to issue non-voting shares is paused pending a Delaware trial set for April " +
-        "2027. The trim signal from Dec 14 is now stronger; held at 6% pending a decision.",
+        "2027. Trimmed from 6% to 4%.",
       color: "#0866ff",
       risk: "Medium",
     },
@@ -561,13 +561,13 @@ export const PORTFOLIO_STOCKS: PortfolioDefinition = {
       name: "Copart Inc.",
       type: "stock",
       sector: "Auto Salvage Marketplaces",
-      allocation: 3,
+      allocation: 4,
       rationale:
-        "7 Powers ~4/7 (network effects between insurers and buyers, scale, and yard land that is hard to replicate). New " +
-        "on Dec 14 as a diversifier unrelated to AI spending: ~23% off its high at about 20x forward earnings, with no " +
-        "funded debt and the Justice Department's anti-money-laundering probe closed. The catch: fiscal Q1 earnings " +
-        "missed and US insurance units fell 7.1% after a lost customer, and large buybacks are drawing down cash. Kept " +
-        "small.",
+        "7 Powers ~4/7 (network effects between insurers and buyers, scale, and yard land that is hard to replicate). " +
+        "New on Dec 14 as a diversifier unrelated to AI spending: ~23% off its high at about 20x forward earnings, " +
+        "with no funded debt and the Justice Department's anti-money-laundering probe closed. The catch: fiscal Q1 " +
+        "earnings missed and US insurance units fell 7.1% after a lost customer, and large buybacks are drawing down " +
+        "cash. Raised from 3% to 4%, still small.",
       color: "#eab308",
       risk: "Medium",
     },

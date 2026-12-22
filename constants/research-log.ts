@@ -28,14 +28,15 @@ export const RESEARCH_LOG: ResearchLogEntry[] = [
     title: "Crypto rebuilt for the bear market, with 2029 sell targets",
     summary:
       "Crypto was the focus this week. With Bitcoin ~64% below its peak, the portfolio was rebuilt around Bitcoin and coins " +
-      "with real usage or revenue, and every coin now has a three-step sell plan for the expected 2029 cycle top. Stock " +
-      "allocations were left alone, with three holdings flagged for a sizing decision.",
+      "with real usage or revenue, and every coin now has a three-step sell plan for the expected 2029 cycle top. In " +
+      "stocks, NVIDIA, Amazon and Meta were trimmed.",
     highlights: [
       "Crypto: BTC 35 → 45, ETH 25 → 20, SOL 12 → 10, LINK 15 → 10; Hyperliquid (10) and Aave (5) added",
       "ONDO removed as its leadership court fight deepened; AVAX removed on weak demand for the token",
       "2029 main sell targets: BTC $170K, ETH $5,000, SOL $240, HYPE $150, LINK $30, AAVE $330",
-      "NVDA flagged: S&P cut its credit rating to AA-, New York opened an inquiry, and Congress passed chip export limits",
-      "AMZN and META flagged: both rallied to within ~6% of their highs and no longer pass the price test",
+      "NVDA trimmed (6 → 4, and 5 → 3 in Tax-Free Growth): credit rating cut to AA-, New York inquiry, new chip export limits",
+      "AMZN (9 → 7) and META (6 → 4) trimmed after rallying to within ~6% of their highs; AMZN 8 → 6 in Tax-Free Growth",
+      "Raised: MSFT 12 → 14, JPM 9 → 11, UNH 7 → 8, CPRT 3 → 4; VOO 19 → 23 in Tax-Free Growth",
       "UNH guided 2027 earnings above $23.50 a share, slightly ahead of estimates",
       "Watchlist: UBER, VEEV and FICO added; ASML down to WATCH on China export limits",
     ],
