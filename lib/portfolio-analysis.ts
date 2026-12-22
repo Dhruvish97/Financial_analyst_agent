@@ -58,7 +58,7 @@ export interface PortfolioAnalysis {
 
 // ── Ticker → Sector Map ───────────────────────────────────────────────────────
 
-export const TICKER_SECTOR: Record<string, string> = {
+const TICKER_SECTOR: Record<string, string> = {
   // Technology / AI
   NVDA: "Technology / AI",
   MSFT: "Technology / AI",
@@ -433,8 +433,7 @@ function buildSellReason(alloc: SectorAllocation): string {
 export function generateRecommendations(
   holdings: EnrichedHolding[],
   allocations: SectorAllocation[],
-  target: PortfolioTarget,
-  totalValue: number
+  target: PortfolioTarget
 ): Recommendation[] {
   const recs: Recommendation[] = [];
 
@@ -541,7 +540,7 @@ export function analysePortfolio(
   const holdings = enrichHoldings(rawHoldings);
   const totalValue = calcTotalValue(holdings);
   const sectorAllocations = calcSectorAllocations(holdings, target, totalValue);
-  const recommendations = generateRecommendations(holdings, sectorAllocations, target, totalValue);
+  const recommendations = generateRecommendations(holdings, sectorAllocations, target);
   const overallScore = calcAlignmentScore(sectorAllocations);
 
   const overweightCount = sectorAllocations.filter((a) => a.status === "overweight").length;

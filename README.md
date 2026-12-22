@@ -18,7 +18,7 @@ live prices, RSI, interactive charts, and moat-based portfolio research.
 | **Dashboard** | CNN Fear & Greed sentiment gauge + live index overview |
 | **Stocks** | Four example US portfolios with live prices, RSI, P/E, 52-week range, market cap, earnings-date badges, per-holding risk ratings, and expandable price charts |
 | **India** | 10 NSE stocks priced in ₹ + 7 sector cards, with an IST market-open indicator and INR-formatted market caps (Cr / KCr / LCr) |
-| **Crypto** | Live prices, 24h change, market cap, and volume for major cryptocurrencies |
+| **Crypto** | Live prices, 24h change, market cap, and illustrative 2029 sell targets for six cryptocurrencies |
 | **Advisor** | Upload a brokerage screenshot → Claude extracts your holdings → get sector-gap analysis and rebalancing suggestions *(disabled by default — see [Advisor setup](#optional-enabling-the-advisor-tab))* |
 
 Every holding row carries a **Low / Medium / High** risk badge, and prices auto-refresh
@@ -36,7 +36,7 @@ every 60 seconds.
 | Charts | Recharts 3 |
 | Market data | [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) |
 | Vision AI | Anthropic Claude (Advisor tab only) |
-| Testing | Jest + React Testing Library — 145 tests |
+| Testing | Jest + React Testing Library |
 | Deployment | Vercel |
 
 ---
@@ -150,7 +150,7 @@ rather than today's market.
 npm test
 ```
 
-145 tests across API routes, hooks, UI primitives, and the portfolio-analysis library.
+Tests across API routes, hooks, UI primitives, and the portfolio-analysis library.
 Large page-level components are excluded from coverage thresholds and verified manually in
 the browser. Route tests use the `@jest-environment node` docblock; `yahoo-finance2` is
 mocked via `__mocks__/`.

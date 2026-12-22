@@ -164,13 +164,7 @@ function StyleSelector({
 
 // ── Step 2: Image upload ───────────────────────────────────────────────────────
 
-function ImageUploader({
-  onHoldings,
-  style,
-}: {
-  onHoldings: (h: DetectedHolding[]) => void;
-  style: PortfolioStyle;
-}) {
+function ImageUploader({ onHoldings }: { onHoldings: (h: DetectedHolding[]) => void }) {
   const [dragging, setDragging] = useState(false);
   const [preview, setPreview] = useState<string | null>(null);
   const [fileName, setFileName] = useState<string | null>(null);
@@ -311,7 +305,7 @@ function ScoreBadge({ score }: { score: number }) {
   );
 }
 
-function AllocationRow({ alloc, target }: { alloc: import("@/lib/portfolio-analysis").SectorAllocation; target: PortfolioTarget }) {
+function AllocationRow({ alloc }: { alloc: import("@/lib/portfolio-analysis").SectorAllocation }) {
   const maxPct = Math.max(alloc.currentPct, alloc.targetPct, 5);
   const isOver = alloc.status === "overweight";
   const isUnder = alloc.status === "underweight";
@@ -543,7 +537,7 @@ function AnalysisResults({
             {analysis.sectorAllocations
               .filter((a) => a.targetPct > 0 || a.currentPct > 0)
               .map((alloc) => (
-                <AllocationRow key={alloc.sector} alloc={alloc} target={target} />
+                <AllocationRow key={alloc.sector} alloc={alloc} />
               ))}
           </div>
         </div>
@@ -677,7 +671,7 @@ export default function PortfolioComparePage() {
               ← Change style
             </button>
           </div>
-          <ImageUploader onHoldings={handleHoldings} style={style} />
+          <ImageUploader onHoldings={handleHoldings} />
         </div>
       )}
 

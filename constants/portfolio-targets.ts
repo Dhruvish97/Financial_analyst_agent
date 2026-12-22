@@ -169,7 +169,7 @@ export const AGGRESSIVE_TARGET: PortfolioTarget = {
 
 // ── India Conservative ────────────────────────────────────────────────────────
 
-export const INDIA_CONSERVATIVE_TARGET: PortfolioTarget = {
+const INDIA_CONSERVATIVE_TARGET: PortfolioTarget = {
   style: "india-conservative",
   market: "india",
   currency: "INR",
@@ -234,7 +234,7 @@ export const INDIA_CONSERVATIVE_TARGET: PortfolioTarget = {
 
 // ── India Aggressive ──────────────────────────────────────────────────────────
 
-export const INDIA_AGGRESSIVE_TARGET: PortfolioTarget = {
+const INDIA_AGGRESSIVE_TARGET: PortfolioTarget = {
   style: "india-aggressive",
   market: "india",
   currency: "INR",

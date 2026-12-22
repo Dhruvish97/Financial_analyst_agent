@@ -3,8 +3,6 @@ import { PORTFOLIO_ROTH_IRA, TICKERS_ROTH_IRA } from "./portfolio-roth-ira";
 import { PORTFOLIO_HOUSE, TICKERS_HOUSE } from "./portfolio-house";
 import { PORTFOLIO_STOCKS, TICKERS_STOCKS } from "./portfolio-stocks";
 
-export { PORTFOLIO_401K, PORTFOLIO_ROTH_IRA, PORTFOLIO_HOUSE, PORTFOLIO_STOCKS };
-
 export const ALL_PORTFOLIOS = [
   PORTFOLIO_401K,
   PORTFOLIO_ROTH_IRA,

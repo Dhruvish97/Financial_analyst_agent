@@ -176,7 +176,7 @@ describe("generateRecommendations", () => {
     ]);
     const total = calcTotalValue(holdings);
     const allocs = calcSectorAllocations(holdings, CONSERVATIVE_TARGET, total);
-    const recs = generateRecommendations(holdings, allocs, CONSERVATIVE_TARGET, total);
+    const recs = generateRecommendations(holdings, allocs, CONSERVATIVE_TARGET);
 
     const sells = recs.filter((r) => r.action === "SELL");
     expect(sells.length).toBeGreaterThan(0);
@@ -189,7 +189,7 @@ describe("generateRecommendations", () => {
     ]);
     const total = calcTotalValue(holdings);
     const allocs = calcSectorAllocations(holdings, CONSERVATIVE_TARGET, total);
-    const recs = generateRecommendations(holdings, allocs, CONSERVATIVE_TARGET, total);
+    const recs = generateRecommendations(holdings, allocs, CONSERVATIVE_TARGET);
 
     const buys = recs.filter((r) => r.action === "BUY");
     expect(buys.length).toBeGreaterThan(0);
@@ -204,7 +204,7 @@ describe("generateRecommendations", () => {
     ]);
     const total = calcTotalValue(holdings);
     const allocs = calcSectorAllocations(holdings, CONSERVATIVE_TARGET, total);
-    const recs = generateRecommendations(holdings, allocs, CONSERVATIVE_TARGET, total);
+    const recs = generateRecommendations(holdings, allocs, CONSERVATIVE_TARGET);
 
     const highPriority = recs.filter((r) => r.priority === "high");
     expect(highPriority.length).toBeGreaterThan(0);
