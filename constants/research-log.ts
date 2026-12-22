@@ -23,6 +23,24 @@ export interface ResearchLogEntry {
 // Newest first.
 export const RESEARCH_LOG: ResearchLogEntry[] = [
   {
+    date: "2026-12-22",
+    scope: "multi",
+    title: "Crypto rebuilt for the bear market, with 2029 sell targets",
+    summary:
+      "Crypto was the focus this week. With Bitcoin ~64% below its peak, the portfolio was rebuilt around Bitcoin and coins " +
+      "with real usage or revenue, and every coin now has a three-step sell plan for the expected 2029 cycle top. Stock " +
+      "allocations were left alone, with three holdings flagged for a sizing decision.",
+    highlights: [
+      "Crypto: BTC 35 → 45, ETH 25 → 20, SOL 12 → 10, LINK 15 → 10; Hyperliquid (10) and Aave (5) added",
+      "ONDO removed as its leadership court fight deepened; AVAX removed on weak demand for the token",
+      "2029 main sell targets: BTC $170K, ETH $5,000, SOL $240, HYPE $150, LINK $30, AAVE $330",
+      "NVDA flagged: S&P cut its credit rating to AA-, New York opened an inquiry, and Congress passed chip export limits",
+      "AMZN and META flagged: both rallied to within ~6% of their highs and no longer pass the price test",
+      "UNH guided 2027 earnings above $23.50 a share, slightly ahead of estimates",
+      "Watchlist: UBER, VEEV and FICO added; ASML down to WATCH on China export limits",
+    ],
+  },
+  {
     date: "2026-12-14",
     scope: "multi",
     title: "Fed hikes again; NVIDIA trimmed and Copart added",

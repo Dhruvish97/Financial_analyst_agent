@@ -34,6 +34,13 @@ export interface PortfolioDefinition {
   holdings: PortfolioHolding[];
 }
 
+/** Illustrative USD sell levels for the expected 2029 cycle top, sold in thirds. */
+export interface SellTargets {
+  first: number;
+  main: number;
+  stretch: number;
+}
+
 export interface CryptoHolding {
   ticker: string;
   displayTicker: string;
@@ -42,6 +49,8 @@ export interface CryptoHolding {
   rationale: string;
   color: string;
   risk: HoldingRisk;
+  sellTargets2029: SellTargets;
+  targetBasis: string; // how the main target was derived
 }
 
 export interface LivePrice {

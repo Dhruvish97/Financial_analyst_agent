@@ -5,7 +5,9 @@ import { PriceDisplay } from "@/components/ui/PriceDisplay";
 import { ChangeIndicator } from "@/components/ui/ChangeIndicator";
 import { LoadingSkeleton } from "@/components/ui/LoadingSkeleton";
 import { RiskBadge } from "@/components/ui/RiskBadge";
+import { SellPlan } from "@/components/crypto/SellPlan";
 import { formatMarketCap } from "@/lib/formatters";
+import { formatMultiple, formatTargetPrice, targetMultiple } from "@/lib/crypto-targets";
 
 const MAX_ALLOCATION = Math.max(...CRYPTO_PORTFOLIO.map((c) => c.allocation));
 
@@ -33,7 +35,7 @@ export function CryptoTable() {
           <table className="w-full text-sm" aria-label="Crypto portfolio holdings with live prices">
             <thead>
               <tr style={{ borderBottom: "1px solid rgba(255,255,255,0.06)", background: "rgba(255,255,255,0.025)" }}>
-                {["#", "Asset", "Name", "Allocation", "Risk", "Price", "24h", "Mkt Cap"].map((h) => (
+                {["#", "Asset", "Name", "Allocation", "Risk", "Price", "24h", "2029 Target", "Mkt Cap"].map((h) => (
                   <th
                     key={h}
                     scope="col"
@@ -81,15 +83,9 @@ export function CryptoTable() {
                       </div>
                     </td>
 
-                    {/* Name + rationale */}
+                    {/* Name (full rationale is in the sell plan below) */}
                     <td className="px-4 py-4">
                       <p className="text-white font-semibold text-sm">{coin.name}</p>
-                      <p
-                        className="text-xs mt-0.5 max-w-xs line-clamp-1 hidden sm:block"
-                        style={{ color: "rgba(255,255,255,0.35)" }}
-                      >
-                        {coin.rationale}
-                      </p>
                     </td>
 
                     {/* Allocation with vivid gradient bar */}
@@ -130,6 +126,16 @@ export function CryptoTable() {
                       <ChangeIndicator changePercent={liveData?.changePercent ?? null} loading={loading} />
                     </td>
 
+                    {/* 2029 main sell target */}
+                    <td className="px-4 py-4 whitespace-nowrap">
+                      <p className="font-mono font-bold text-white text-sm">
+                        {formatTargetPrice(coin.sellTargets2029.main)}
+                      </p>
+                      <p className="font-mono text-[11px]" style={{ color: "#00e5a0" }}>
+                        {formatMultiple(targetMultiple(liveData?.price, coin.sellTargets2029.main))}
+                      </p>
+                    </td>
+
                     {/* Mkt cap */}
                     <td className="px-4 py-4 text-right hidden lg:table-cell">
                       <span className="font-mono text-xs" style={{ color: "rgba(255,255,255,0.35)" }}>
@@ -151,6 +157,8 @@ export function CryptoTable() {
       <p className="text-[11px] mt-3 text-center" style={{ color: "rgba(255,255,255,0.2)" }}>
         Prices refresh every 60 seconds · Crypto markets trade 24/7
       </p>
+
+      <SellPlan prices={prices} />
     </div>
   );
 }

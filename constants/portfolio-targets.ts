@@ -99,8 +99,8 @@ export const AGGRESSIVE_TARGET: PortfolioTarget = {
   tagline: "Maximum Growth · High Conviction",
   description:
     "Concentrates in high-7-Powers moat companies and secular megatrends, accepting short-term volatility for 5–10 " +
-    "year returns. December 14, 2026: the Fed raised rates to 4.00–4.25% on Dec 9 and signalled a higher 2027 path, " +
-    "and AI financing is tighter. AI chips are still suggested but tilted to suppliers with pricing power (TSM, AVGO) " +
+    "year returns. December 22, 2026: rates are at 4.00–4.25% with a higher 2027 path signalled, " +
+    "AI financing is tighter and Congress has passed new chip export limits. AI chips are still suggested but tilted to suppliers with pricing power (TSM, AVGO) " +
     "with NVDA sized down while its investigations are open. Pulled-back quality outside AI (JPM, UNH, NFLX, CPRT) is " +
     "the diversifier.",
   riskLevel: "Aggressive",

@@ -23,59 +23,59 @@ export interface CandidateScreening {
 }
 
 export const CANDIDATE_SCREENING: CandidateScreening[] = [
-  // ── Dec 14, 2026 weekly refresh: US names researched but not held.
+  // ── Dec 22, 2026 weekly refresh: US names researched but not held.
   {
     ticker: "VRT",
     name: "Vertiv Holdings",
     market: "us",
     label: "STRONG WATCH",
-    date: "2026-12-14",
+    date: "2026-12-22",
     rationale:
-      "~55% off its high at ~19x forward with net cash and strong Q3 orders. Passes the four tests at starter size, but " +
-      "is far more concentrated in data centers than ETN, which matters while AI financing is tightening. Would move up " +
-      "if project pauses and state moratoriums stop spreading.",
+        "~52% off its high at ~18x forward with net cash and strong Q3 orders. It fell ~7% on Dec 22 with other AI-" +
+        "infrastructure names. Passes the four tests at starter size, but is far more concentrated in data centers " +
+        "than ETN. Would move up if project pauses and state moratoriums stop spreading.",
   },
   {
     ticker: "ASML",
     name: "ASML Holding",
     market: "us",
-    label: "STRONG WATCH",
-    date: "2026-12-14",
+    label: "WATCH",
+    date: "2026-12-22",
     rationale:
-      "Up from WATCH. Monopoly in EUV lithography, ~34% off its high at ~21x forward. The open question is China: " +
-      "proposed export curbs sit in a defense bill that failed a House procedural vote on Dec 10. Its balance sheet was " +
-      "not re-checked this cycle.",
+        "Down from STRONG WATCH. Monopoly in EUV lithography, ~33% off its high at ~21x forward with net cash. But " +
+        "the export bill Congress passed Dec 21 includes the MATCH Act, which would limit what it can sell and " +
+        "service in China. Wait until the size of that hit is known.",
   },
   {
     ticker: "AMD",
     name: "Advanced Micro Devices",
     market: "us",
     label: "WATCH",
-    date: "2026-12-14",
+    date: "2026-12-22",
     rationale:
-      "~36% off its high at ~28x forward, still about three times NVDA's multiple, with customer concentration in " +
-      "OpenAI that is hard to size. Would qualify on a lower price.",
+        "~28% off its high at ~27x forward, still over three times NVDA's multiple, with customer concentration in " +
+        "OpenAI that is hard to size and new China export limits on the way. Would qualify on a lower price.",
   },
   {
     ticker: "MU",
     name: "Micron Technology",
     market: "us",
     label: "WATCH",
-    date: "2026-12-14",
+    date: "2026-12-22",
     rationale:
-      "~40% off its high at a very low forward multiple that looks like peak-cycle earnings. Earnings are due around " +
-      "Dec 17 and Bernstein downgraded on Dec 7, expecting DRAM to peak within about a year. No buying before the " +
-      "report.",
+        "Fiscal Q1 (Dec 17) beat with $63.6B of revenue and a ~$68B guide, yet the stock fell ~6–8% the next day: " +
+        "gross margin was flat and pricing may have peaked. ~38% off its high at ~4x forward, still the look of peak-" +
+        "cycle earnings. Not a buy until DRAM pricing direction is clear.",
   },
   {
     ticker: "LLY",
     name: "Eli Lilly",
     market: "us",
     label: "WATCH",
-    date: "2026-12-14",
+    date: "2026-12-22",
     rationale:
-      "High-quality growth and defensive, with strong retatrutide data and a $30B buyback in December, but only ~7% off " +
-      "its high at ~29x forward. Fails only the price test.",
+        "High-quality growth and defensive, with strong retatrutide data and a $30B buyback. Now ~11% off its high at " +
+        "~26x forward, getting closer to passing the price test.",
   },
   {
     ticker: "V",
@@ -136,6 +136,40 @@ export const CANDIDATE_SCREENING: CandidateScreening[] = [
     rationale:
       "New. Animal-health leader ~39% off its high at ~13x forward, but demand and competition pressure run into 2027 " +
       "and it carries about $9B of debt.",
+  },
+  {
+    ticker: "UBER",
+    name: "Uber Technologies",
+    market: "us",
+    label: "WATCH",
+    date: "2026-12-22",
+    rationale:
+      "New. Q3 bookings grew 20% and trips 16%, and it trades at ~14x forward earnings, ~31% off its high, with " +
+      "roughly $10B of trailing free cash flow reported. Two-sided network effects are a real moat, but Waymo and " +
+      "Tesla robotaxis are a genuine threat to it. A candidate if its robotaxi partnerships show it keeps the " +
+      "customer.",
+  },
+  {
+    ticker: "VEEV",
+    name: "Veeva Systems",
+    market: "us",
+    label: "WATCH",
+    date: "2026-12-22",
+    rationale:
+      "New. Software for drug makers with high switching costs, $7.7B of cash and almost no debt. Fiscal Q3 revenue " +
+      "grew 18% and 14 of the top 20 drug companies have chosen its new CRM. Only ~17% off its high at ~26x " +
+      "forward, so it needs a better price.",
+  },
+  {
+    ticker: "FICO",
+    name: "Fair Isaac",
+    market: "us",
+    label: "ON RADAR",
+    date: "2026-12-22",
+    rationale:
+      "New. Credit-score leader ~65% off its high at ~12x forward even though annual revenue grew 27%. The moat " +
+      "itself is in question: regulators told Fannie Mae and Freddie Mac to accept the rival VantageScore from all " +
+      "lenders, and Rocket Mortgage now prefers it. It also carries ~$5B of debt.",
   },
   {
     ticker: "ITC",

@@ -1,6 +1,10 @@
 /**
  * Roth IRA Portfolio — Semi Short Term, Moderately Aggressive
  *
+ * DECEMBER 22, 2026 — WEEKLY REFRESH (no allocation changes)
+ *   NVDA and AMZN flagged for a human sizing decision; UNH 2027 guidance beat. See
+ *   constants/portfolio-stocks.ts for detail.
+ *
  * DECEMBER 14, 2026 — WEEKLY REFRESH (allocation change approved by the user)
  *   NVDA 8 → 5 and VOO 16 → 19: material control weaknesses, federal inquiries and a board
  *   investigation make it an event that can't be sized from outside. Fed now at 4.00–4.25%.
@@ -108,7 +112,7 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
   accentColor: "border-green-500/40",
   cardGradient: "from-green-500/10 to-transparent",
   description:
-    "Rebuilt on Nov 25, 2026 and refreshed Dec 14. A tax-free account is a good place to buy long-duration growth on " +
+    "Rebuilt on Nov 25, 2026 and refreshed Dec 22. A tax-free account is a good place to buy long-duration growth on " +
     "sale, so this portfolio leans into the correction through a broad-index core (VOO + QQQ, 33%) rather than " +
     "concentrated single names. NVIDIA was cut to 5% while its investigations are open, with the difference moved " +
     "into the S&P 500 fund.",
@@ -127,9 +131,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "ETF — S&P 500",
       allocation: 19,
       rationale:
-        "The core, raised from 16% to 19% with the money taken out of NVIDIA. The S&P 500 is ~10% off its high and " +
-        "includes the healthcare, financial and defensive sectors that have held up better than AI names. In a Roth, " +
-        "low-turnover index exposure bought during a correction compounds untaxed.",
+        "The core. The S&P 500 fund is ~7% off its high and includes the healthcare, financial and defensive sectors " +
+        "that have held up better than AI names. In a Roth, low-turnover index exposure bought during a correction " +
+        "compounds untaxed.",
       color: "#22c55e",
       risk: "Low",
     },
@@ -140,8 +144,8 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "ETF — Nasdaq 100",
       allocation: 14,
       rationale:
-        "Growth-tilted index exposure, a larger discount than the S&P because the correction is concentrated in tech (the " +
-        "Nasdaq is ~15% off its high). It overlaps the single names below on purpose: it spreads the AI bet across 100 " +
+        "Growth-tilted index exposure at ~12% off its high, a larger discount than the S&P 500 because the correction " +
+        "was concentrated in tech. It overlaps the single names below on purpose: it spreads the AI bet across 100 " +
         "companies instead of relying on picking the right three.",
       color: "#8884d8",
       risk: "Medium",
@@ -153,9 +157,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Cloud & AI",
       allocation: 12,
       rationale:
-        "7 Powers 7/7. Free cash flow was $18.6B last quarter and commercial backlog is $677B. ~21% off its high at ~21x " +
-        "forward after early-December worries about OpenAI's revenue (reported, not confirmed by OpenAI) and an EU cloud " +
-        "gatekeeper designation. The quality anchor of the single names.",
+        "7 Powers 7/7. Free cash flow was $18.6B last quarter and commercial backlog is $677B. ~18% off its high at " +
+        "~19x forward after recovering part of its early-December drop. The quality anchor of the single names, with " +
+        "OpenAI's share of the backlog the thing to watch.",
       color: "#00a4ef",
       risk: "Low",
     },
@@ -166,9 +170,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Semiconductor Foundry",
       allocation: 10,
       rationale:
-        "7 Powers 6/7. Makes the leading-edge chips for most AI designs, with November revenue up 63.5% year on year and " +
-        "a net-cash balance sheet. ~32% off its high at ~16x forward. A 5–10 year horizon is the right place to carry its " +
-        "main risk, Taiwan geopolitics.",
+        "7 Powers 6/7. Makes the leading-edge chips for most AI designs, with November revenue up 63.5% year on year " +
+        "and a net-cash balance sheet. ~29% off its high at ~15x forward. A 5–10 year horizon is the right place to " +
+        "carry its main risk, Taiwan geopolitics.",
       color: "#9333ea",
       risk: "Medium",
     },
@@ -179,8 +183,8 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Internet & AI",
       allocation: 10,
       rationale:
-        "7 Powers 6/7 at ~14x trailing earnings, ~34% off its high, with a fast-growing cloud business and TPUs becoming " +
-        "a product line. The trade-off is real: Q3 free cash flow was −$9.1B and capex rises again in 2027.",
+        "7 Powers 6/7 at ~15x trailing earnings, ~29% off its high, with a fast-growing cloud business and TPUs " +
+        "becoming a product line. The trade-off is real: Q3 free cash flow was −$9.1B and capex rises again in 2027.",
       color: "#4285f4",
       risk: "Medium",
     },
@@ -191,9 +195,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "AI Semiconductors",
       allocation: 5,
       rationale:
-        "7 Powers 6/7 at ~9x forward, ~48% off its high. Cut from 8% to 5%: the Dec 9 10-Q discloses material control " +
-        "weaknesses and SEC, Justice and Commerce inquiries, and the board is investigating the CEO. A long horizon can " +
-        "absorb noise, but not an outcome nobody can yet size.",
+        "7 Powers 6/7 at ~8x forward, ~44% off its high. S&P cut its credit rating to AA- on Dec 22 over internal-" +
+        "control weaknesses, New York's attorney general opened a civil inquiry, and Congress passed a bill limiting " +
+        "its China exports. Held at 5% and flagged for a further trim decision.",
       color: "#76b900",
       risk: "High",
     },
@@ -204,9 +208,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Cloud & E-Commerce",
       allocation: 8,
       rationale:
-        "7 Powers 6/7. AWS grew ~39% in Q3 with a large contracted backlog. ~12% off its high; trailing free cash flow is " +
-        "about −$42B and it raised $13B in convertible notes on Dec 1. No dividend, so all of the return compounds inside " +
-        "the Roth.",
+        "7 Powers 6/7. AWS grew ~39% in Q3 with a large contracted backlog, but the stock is back to only ~5% off its " +
+        "high while free cash flow stays deeply negative. No dividend, so all of the return compounds inside the " +
+        "Roth. Flagged for a trim decision.",
       color: "#ff9900",
       risk: "Medium",
     },
@@ -217,8 +221,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Semiconductors & Software",
       allocation: 6,
       rationale:
-        "7 Powers 5/7. Fiscal Q4 revenue $35.4B (+97%) and the FY27 AI revenue outlook raised to $125B. ~29% off its high " +
-        "at ~18x forward, with analysts debating how AI customers finance orders. Build in stages rather than one buy.",
+        "7 Powers 5/7. Fiscal Q4 revenue $35.4B (+97%) and the FY27 AI revenue outlook raised to $125B. ~22% off its " +
+        "high at ~13x forward, with analysts debating how AI customers finance orders. Build in stages rather than " +
+        "one buy.",
       color: "#cc0000",
       risk: "High",
     },
@@ -229,8 +234,8 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Electrical & Power Infrastructure",
       allocation: 6,
       rationale:
-        "7 Powers 4/7. The electricity bottleneck is a decade-long theme and Eaton is a diversified way to own it: ~33% " +
-        "off its high at ~20x forward, selling to utilities, aerospace and industry as well as data centers.",
+        "7 Powers 4/7. The electricity bottleneck is a decade-long theme and Eaton is a diversified way to own it: " +
+        "~31% off its high at ~20x forward, selling to utilities, aerospace and industry as well as data centers.",
       color: "#14b8a6",
       risk: "Medium",
     },
@@ -253,8 +258,9 @@ export const PORTFOLIO_ROTH_IRA: PortfolioDefinition = {
       sector: "Managed Healthcare",
       allocation: 5,
       rationale:
-        "7 Powers 4/7. ~26% off its high at ~15x forward while the proposed CRUSH Medicare Advantage audit rule is in its " +
-        "comment period (to Jan 19, 2027). No 2027 guidance yet, so it stays smaller here than in Aggressive Growth.",
+        "7 Powers 4/7. ~25% off its high at ~15x forward. 2027 guidance (Dec 15) came in above $23.50 a share, " +
+        "slightly ahead of estimates, removing one of its two big unknowns. The other, the proposed CRUSH Medicare " +
+        "Advantage audit rule, is open for comment to Jan 19, 2027.",
       color: "#6366f1",
       risk: "High",
     },

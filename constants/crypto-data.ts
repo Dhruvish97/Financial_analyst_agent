@@ -1,4 +1,38 @@
 /**
+ * Crypto Portfolio — 2029 Cycle Opportunity Set
+ *
+ * DECEMBER 22, 2026 — REBUILD + 2029 SELL TARGETS (user-requested; supersedes the lineups below)
+ *   MARKET    BTC ~$45K, ~64% below its $126.2K peak (Oct 6, 2025); bear-market low so far $40,864
+ *             (Dec 5). ETH ~70% and SOL ~80% below their peaks. Drivers: Fed hikes (now
+ *             4.00–4.25%), ~$7.7B of 2026 spot-BTC ETF outflows, and a Dec 2 NSA advisory urging a
+ *             faster move to post-quantum cryptography. The CLARITY Act failed in the Senate.
+ *             The low is NOT confirmed; build positions in stages.
+ *   CHANGES   BTC 35 → 45, ETH 25 → 20, SOL 12 → 10, LINK 15 → 10, HYPE added at 10, AAVE added at 5.
+ *   − ONDO    Removed. The governance flag raised Sept 27 got worse: a Delaware court ruled on
+ *             control Dec 18, trial continues into 2027, and the founder's estate holds ONDO with a
+ *             tax bill reported due in February.
+ *   − AVAX    Removed. ~63% off its 52-week high with weak demand and ongoing issuance; network
+ *             activity has not turned into demand for the token.
+ *
+ * 2029 TARGET METHOD
+ *   Timing    The next halving is ~April 2028. The last three tops came ~17–18 months after a
+ *             halving (Dec 2017, Nov 2021, Oct 2025), which points to ~Sep–Nov 2029.
+ *   BTC       Low-to-top multiples keep shrinking: ~117x (2015–17), ~22x (2018–21), ~8x (2022–25).
+ *             Main target assumes ~4.2x from the $40,864 low = $170K, or 1.35x the last peak
+ *             (prior peak-to-peak: 3.4x, then 1.8x). Bernstein's 2029 base case is ~$300K.
+ *   Altcoins  Anchored to each coin's own prior peaks, then checked against implied market cap.
+ *   Selling   One third at each level; whatever is left is sold by the end of 2029 regardless.
+ *   CAVEATS   Three cycles is a tiny sample, ETF-era analysts dispute that the cycle still holds,
+ *             and many altcoins never regain their highs. If the low is broken, redo the targets.
+ *
+ * SCREENED, NOT ADDED
+ *   ~ ZEC     WATCH     (~$600, up from ~$23 in 2023; already had its run, peaked $1,684 in Sept)
+ *   ~ BNB     WATCH     (resilient, but tied to one exchange)
+ *   ~ XRP     ON RADAR  (high valuation relative to network activity; ETF outflows)
+ *   ~ TAO     ON RADAR  (AI-compute theme; no fundamentals verified this cycle)
+ *
+ * HISTORY — prior notes (superseded by the block above):
+ *
  * Crypto Portfolio — 2-4 Year Long-Term Opportunity Set
  *
  * Unlike the equity portfolios, this file had never been through a dated research cycle —
@@ -97,95 +131,97 @@
 
 import { CryptoHolding } from "@/types/portfolio";
 
+/** When past cycles suggest the next top could fall. */
+export const CYCLE_TOP_WINDOW = "Sep–Nov 2029";
+
 export const CRYPTO_PORTFOLIO: CryptoHolding[] = [
   {
     ticker: "BTC-USD",
     displayTicker: "BTC",
     name: "Bitcoin",
-    allocation: 35,
+    allocation: 45,
     rationale:
-      "The core anchor. Institutional-reserve-asset thesis keeps strengthening: the US Strategic Bitcoin Reserve, $564B in cumulative spot-ETF net inflows, and " +
-      "160+ listed companies now holding 110.5k+ BTC on their balance sheets. ETF daily inflows have exceeded $400M on strong days, and large asset managers holding " +
-      "BTC ETF positions are up 150% YoY. The halving still matters for long-run supply, but flows — not the halving — are now the marginal price driver; Bitwise " +
-      "estimates ETF demand alone could absorb more than 100% of newly issued BTC/ETH/SOL supply. Broke back above $84,000 in late September — its highest level since Jan 31 — on continued " +
-      "institutional buying. Over a 2-4 year horizon, unmatched network effects and brand recognition, plus a widening base of fiduciary buyers (pension funds, regulated ETF vehicles) with " +
-      "multi-year mandates, remain the core case.",
+      "The anchor, raised from 35%. At ~64% below its peak this is already the longest bear market on record but the " +
+      "shallowest, and it is the only coin here that has made a clear new high in every cycle. Two risks to respect: spot ETFs " +
+      "have lost ~$7.7B this year, and post-quantum upgrades (BIP-360/361) are still only drafts, with developer " +
+      "proposals due in late January. No attack on Bitcoin has been demonstrated.",
     color: "#f7931a",
     risk: "Medium",
+    sellTargets2029: { first: 110_000, main: 170_000, stretch: 300_000 },
+    targetBasis: "~4.2x from the Dec 2026 low, continuing the shrinking-returns pattern; stretch is Bernstein's 2029 base case",
   },
   {
     ticker: "ETH-USD",
     displayTicker: "ETH",
     name: "Ethereum",
-    allocation: 25,
+    allocation: 20,
     rationale:
-      "Dominant smart-contract platform and the settlement layer most RWA-tokenization projects (Ondo, BlackRock's BUIDL, Chainlink CCIP) build on top of. The 2026 " +
-      "roadmap runs three tracks — Scale, UX, Harden — with the Glamsterdam and Hegotá upgrades targeting higher throughput, tighter L2 integration, and post-quantum " +
-      "resilience; enshrined proposer-builder separation reduces trust in off-chain block builders. Staking has cleared a major regulatory hurdle: the SEC and CFTC " +
-      "jointly classified ETH as a digital commodity and confirmed staking isn't a securities offering, clearing the way for BlackRock's staked-ETH ETF ($155M in " +
-      "its first 24 hours). Over 1M validators are active and 30%+ of supply is staked, providing a real yield component on top of price appreciation potential.",
+      "Still the main base for DeFi and tokenized assets, and ahead of Bitcoin on quantum planning: the Hegotá upgrade is " +
+      "now focused almost entirely on it. Glamsterdam is provisionally set for Jan 26, 2027. Cut from 25% because its 2025 peak " +
+      "($4,954) barely beat 2021's ($4,892), so it has been lagging Bitcoin for a full cycle, and ~1.5M ETH is " +
+      "queued to leave staking.",
     color: "#627eea",
-    risk: "Medium",
+    risk: "High",
+    sellTargets2029: { first: 3_300, main: 5_000, stretch: 8_000 },
+    targetBasis: "A return to the ~$4,900 level where both of the last two cycles peaked",
   },
   {
     ticker: "SOL-USD",
     displayTicker: "SOL",
     name: "Solana",
-    allocation: 12,
+    allocation: 10,
     rationale:
-      "High-throughput L1 with the deepest consumer-app and DeFi activity outside Ethereum. Firedancer, Jump Crypto's independent validator client, has been live on " +
-      "mainnet since December 2025 and reached roughly 20%+ of active validators by Q2 2026 — real client diversity and a path toward 1M TPS, but full network " +
-      "adoption is still projected 12-24 months out. The Alpenglow consensus upgrade, targeting ~150ms finality, could activate as early as Q3 2026 if testing stays " +
-      "clean. Trading ~$122, +4.5% in a recent session as the broader crypto market rallied. Reduced slightly this cycle to reflect that the throughput/reliability thesis is still mid-rollout " +
-      "rather than fully proven at scale — still the highest-conviction growth-L1 bet in the portfolio, just not yet a finished story.",
+      "The leading high-speed chain at ~80% below its peak, with spot ETFs, a second validator client (Firedancer) live, " +
+      "a quantum-safe upgrade planned for February and a DTCC connection planned for 2027. Trimmed from 12%: revenue fell sharply as memecoin trading " +
+      "faded, and the Alpenglow speed upgrade is still not confirmed live. New supply is also why its target sits below " +
+      "the old high.",
     color: "#9945ff",
     risk: "High",
+    sellTargets2029: { first: 140, main: 240, stretch: 400 },
+    targetBasis: "~80% of the $294 peak, discounted for token inflation",
+  },
+  {
+    ticker: "HYPE32196-USD",
+    displayTicker: "HYPE",
+    name: "Hyperliquid",
+    allocation: 10,
+    rationale:
+      "New. The strongest large coin in this bear market (~34% off its high while most are down 55–75%) because it earns " +
+      "real money: ~51% of on-chain perpetuals volume, with ~$89M in 30-day revenue going to buybacks. Real risks: no full " +
+      "cycle of history, a large share of supply not yet circulating, few validators, rising competition, and US " +
+      "regulators saying perpetuals platforms need approval to serve US retail.",
+    color: "#50d2c1",
+    risk: "High",
+    sellTargets2029: { first: 98, main: 150, stretch: 250 },
+    targetBasis: "~1.5x the Sept 2026 high of $98; kept modest because supply will grow",
   },
   {
     ticker: "LINK-USD",
     displayTicker: "LINK",
     name: "Chainlink",
-    allocation: 15,
+    allocation: 10,
     rationale:
-      "Critical oracle and cross-chain infrastructure — the strongest concrete 2-4 year institutional moat found this cycle. Circle's institutional blockchain, Arc, " +
-      "launched on schedule Sep 16, 2026 with Chainlink live from day one — Data Streams Sep 15, CCIP Sep 16 — with founding validators including BlackRock, DTCC, Visa, Mastercard, and ICE; the " +
-      "DTCC (the world's largest securities clearinghouse) is separately expected to begin tokenizing DTC-custodied assets on Chainlink infrastructure in H2 2027; a SWIFT partnership bridges " +
-      "traditional bank messaging rails into CCIP; and Charles Schwab added LINK to its retail crypto platform Aug 30. Nine new integrations across five chains were announced Aug 31 alone. " +
-      "Ondo Finance's " +
-      "tokenized-securities platform — itself tied to Fidelity, BlackRock, and PayPal's PYUSD — runs on Chainlink oracles, and network transfer volume is up 1,972% " +
-      "YoY to $7.77B. This is the 'picks and shovels' bet on the broader RWA-tokenization supercycle rather than a bet on any single chain winning.",
+      "The best institutional story in crypto: DTCC's tokenization service went live in October using Chainlink, and Circle's Arc " +
+      "launched on it in September. Cut from 15% because that success has not reached the token. LINK fell anyway, and " +
+      "none of the partners disclose how much LINK they use. Its 2024 peak was also well below 2021's.",
     color: "#375bd2",
-    risk: "Medium",
+    risk: "High",
+    sellTargets2029: { first: 17, main: 30, stretch: 52 },
+    targetBasis: "A return to the Dec 2024 peak of ~$31; stretch is the 2021 all-time high",
   },
   {
-    ticker: "AVAX-USD",
-    displayTicker: "AVAX",
-    name: "Avalanche",
-    allocation: 8,
-    rationale:
-      "Subnet (now 'Avalanche L1') architecture lets institutions run private, regulated chains for tokenized bonds, equities, and private funds separate from public " +
-      "DeFi — 75+ active L1s were live by end-2025, up 158% YoY, after the Avalanche9000/Etna fork cut the cost of launching one by 99%+. Charles Schwab added AVAX " +
-      "trading for its retail client base Aug 29, 2026, and the Helicon mainnet upgrade (planned for later in 2026) targets improved validator and staking " +
-      "economics. Trading ~$11 as of late September, well off multi-year highs — the institutional-subnet thesis here is about 2-4yr adoption, not near-term price. A steadier, more institution-" +
-      "facing complement to LINK's oracle-layer bet on the same RWA-tokenization trend.",
-    color: "#e84142",
-    risk: "Medium",
-  },
-  {
-    ticker: "ONDO-USD",
-    displayTicker: "ONDO",
-    name: "Ondo Finance",
+    ticker: "AAVE-USD",
+    displayTicker: "AAVE",
+    name: "Aave",
     allocation: 5,
     rationale:
-      "A direct, pure-play bet on real-world-asset tokenization, the single most explosive theme found when this was added: on-chain RWA value grew from roughly " +
-      "$5.5B in early 2025 to ~$30B by mid-2026, led by BlackRock, JPMorgan, and Franklin Templeton. Ondo's TVL has crossed $3B; its OUSG product directly holds BlackRock BUIDL shares, and Ondo " +
-      "and BlackRock jointly launched 'Ondo Intelligent Portfolios' (three tokenized, BlackRock-model portfolios) on Sep 24 — a genuine new positive catalyst. " +
-      "FLAGGED FOR HUMAN REVIEW this cycle: a real governance problem has surfaced since this was added — founder Nathan Allman died in May 2026, and a corporate-control fight became public Sep 24, " +
-      "with his estate alleging CEO Ian De Bode improperly assumed control. This is the same category of transparency/governance red flag that got INJ removed last cycle, now showing up on the " +
-      "coin that took INJ's slot. A January 2026 token unlock also added ~1.94B ONDO to circulating supply, a real dilution risk. Not removed this cycle — the position is already small and the " +
-      "BlackRock news is real — but this is a live risk, not a settled thesis.",
-    color: "#1d4ed8",
+      "New, small. The best-known DeFi lender, with record DAO revenue in December. Read that carefully: about four-fifths came " +
+      "from liquidations during the crash, not steady lending. Reports also conflict on whether token buybacks are running. " +
+      "Included as a small bet that lending with real revenue outlasts this bear market.",
+    color: "#b6509e",
     risk: "High",
+    sellTargets2029: { first: 180, main: 330, stretch: 600 },
+    targetBasis: "~80% of the Dec 2024 peak of $399; stretch is ~90% of the 2021 high",
   },
 ];
 
