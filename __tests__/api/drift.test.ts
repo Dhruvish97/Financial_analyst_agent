@@ -8,7 +8,7 @@ import YahooFinance from "yahoo-finance2";
 jest.mock("yahoo-finance2");
 
 const yf = (
-  YahooFinance as jest.Mock & {
+  YahooFinance as unknown as jest.Mock & {
     __instance: { quote: jest.Mock; chart: jest.Mock };
   }
 ).__instance;

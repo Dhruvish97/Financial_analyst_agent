@@ -57,6 +57,7 @@ function RSIBadge({ rsi }: { rsi: number | null | undefined }) {
 function EarningsBadge({ earningsDate }: { earningsDate: string | null | undefined }) {
   if (!earningsDate) return null;
   const diffDays = Math.ceil(
+    // eslint-disable-next-line react-hooks/purity -- day-level countdown, client-only data
     (new Date(earningsDate + "T12:00:00Z").getTime() - Date.now()) / 86_400_000
   );
   if (diffDays < 0 || diffDays > 45) return null;

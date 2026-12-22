@@ -6,7 +6,7 @@ Read this file at the start of every conversation. Follow every rule here withou
 
 ## Project Overview
 
-- **Framework**: Next.js 14 App Router, TypeScript strict mode, Tailwind CSS v4, Recharts 3
+- **Framework**: Next.js 16 App Router, TypeScript strict mode, Tailwind CSS v4, Recharts 3
 - **Data**: yahoo-finance2 (live quotes, RSI, OHLC charts), CNN Fear & Greed API
 - **Deployment**: Vercel Hobby (free tier) — `maxDuration = 30` on all API routes, `force-dynamic`
 - **Live URL**: https://financial-analyst-agent-beta.vercel.app

@@ -37,6 +37,7 @@ function fmtPE(v: number | null): string {
 
 function EarningsBadge({ earningsDate }: { earningsDate: string | null | undefined }) {
   if (!earningsDate) return null;
+  // eslint-disable-next-line react-hooks/purity -- day-level countdown, client-only data
   const diffDays = Math.round((new Date(earningsDate + "T12:00:00Z").getTime() - Date.now()) / 86400000);
   if (diffDays < 0 || diffDays > 45) return null;
   const style =
